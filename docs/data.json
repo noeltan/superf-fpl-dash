@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T16:28:11Z",
+ "generated_at": "2026-11-28T15:20:48Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8,9 +8,9 @@
  },
  "current": {
   "season": "2026/27",
-  "gameweek": 11,
-  "next_gw": 12,
-  "state": "final"
+  "gameweek": 12,
+  "next_gw": 13,
+  "state": "live"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -31,16 +31,16 @@
   },
   "monthly": {
    "stake_per_gw": 5,
-   "gameweeks": 3,
-   "stake": 15,
-   "pot": 180,
+   "gameweeks": 6,
+   "stake": 30,
+   "pot": 360,
    "split": [
     0.7,
     0.3
    ],
    "net": [
-    111,
-    39
+    222,
+    78
    ]
   },
   "season": {
@@ -2212,11 +2212,11 @@
     "ko": "2026-11-27T20:00:00Z",
     "dh": 4,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 3,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 119
    },
    {
@@ -2225,9 +2225,9 @@
     "ko": "2026-11-28T15:00:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 0,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 117
@@ -2238,9 +2238,9 @@
     "ko": "2026-11-28T15:00:00Z",
     "dh": 3,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 0,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 118
@@ -5907,18 +5907,18 @@
   {
    "pos": 8,
    "team": 6,
-   "p": 11,
+   "p": 12,
    "w": 5,
    "d": 1,
-   "l": 5,
-   "gf": 20,
-   "ga": 20,
-   "gd": 0,
+   "l": 6,
+   "gf": 22,
+   "ga": 23,
+   "gd": -1,
    "pts": 16,
    "form": [
-    "W",
     "L",
     "W",
+    "L",
     "L",
     "L"
    ]
@@ -6020,6 +6020,25 @@
   },
   {
    "pos": 14,
+   "team": 18,
+   "p": 12,
+   "w": 3,
+   "d": 3,
+   "l": 6,
+   "gf": 12,
+   "ga": 17,
+   "gd": -5,
+   "pts": 12,
+   "form": [
+    "D",
+    "L",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "pos": 15,
    "team": 7,
    "p": 11,
    "w": 4,
@@ -6038,7 +6057,7 @@
    ]
   },
   {
-   "pos": 15,
+   "pos": 16,
    "team": 10,
    "p": 11,
    "w": 2,
@@ -6057,7 +6076,7 @@
    ]
   },
   {
-   "pos": 16,
+   "pos": 17,
    "team": 12,
    "p": 11,
    "w": 3,
@@ -6072,25 +6091,6 @@
     "D",
     "D",
     "L",
-    "L"
-   ]
-  },
-  {
-   "pos": 17,
-   "team": 18,
-   "p": 11,
-   "w": 2,
-   "d": 3,
-   "l": 6,
-   "gf": 9,
-   "ga": 15,
-   "gd": -6,
-   "pts": 9,
-   "form": [
-    "L",
-    "D",
-    "L",
-    "W",
     "L"
    ]
   },
@@ -7642,52 +7642,23 @@
   }
  ],
  "month_current": {
-  "month": "NOV",
-  "gameweeks": 3,
-  "opens_gw": 10,
-  "closes_gw": 12,
-  "played": [
-   10,
-   11
-  ],
-  "remaining": 1,
-  "stake": 15,
-  "pot": 180,
+  "month": "DEC",
+  "gameweeks": 6,
+  "opens_gw": 13,
+  "closes_gw": 18,
+  "played": [],
+  "remaining": 6,
+  "stake": 30,
+  "pot": 360,
   "net": [
-   111,
-   39
+   222,
+   78
   ],
-  "totals": {
-   "noel": 103,
-   "jack": 107,
-   "sam": 93,
-   "weihun": 81,
-   "soonlee": 97,
-   "boonsiang": 107,
-   "tianpin": 93,
-   "chris": 101,
-   "calvinfoo": 91,
-   "shaikzahir": 123,
-   "weichenlim": 89,
-   "wayshoonlim": 73
-  },
-  "order": [
-   "shaikzahir",
-   "boonsiang",
-   "jack",
-   "noel",
-   "chris",
-   "soonlee",
-   "sam",
-   "tianpin",
-   "calvinfoo",
-   "weichenlim",
-   "weihun",
-   "wayshoonlim"
-  ],
-  "gap_to_first": 16,
-  "callout": "Zahir leads the November pot on 123, 16 clear of Boon, and would take RM111 if it held \u2014 would, not is. 1 gameweek left; nothing settles until GW12 is final.",
-  "note": "November is 2 of 3 gameweeks in, RM180 in the pot. Nothing settles until the last one is final."
+  "totals": {},
+  "order": [],
+  "gap_to_first": 0,
+  "callout": null,
+  "note": "December opens with GW13 \u2014 RM30 each, RM360 in the pot, 6 gameweeks to decide it."
  },
  "totals": {
   "noel": 635,
@@ -9514,7 +9485,7 @@
     ]
    }
   ],
-  "footer": "GW12 deadline: Sat 28 Nov, 02:30 MYT.",
-  "text": "SuperF \u00b7 GW11 settled \u00b7 Mon 23 Nov\n\nGW11\nZahir takes GW11 on 53 pts and is owed RM74.\nChris is second on 43 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Zahir \u2014 53 pts (+RM74)\n2. Chris \u2014 43 pts (+RM26)\n3. Calvin \u2014 39 pts (\u2212RM10)\n4. Noel \u2014 39 pts (\u2212RM10)\n5. Wei Chen \u2014 39 pts (\u2212RM10)\n6. Sam \u2014 35 pts (\u2212RM10)\n7. Jack \u2014 34 pts (\u2212RM10)\n8. Tian Pin \u2014 34 pts (\u2212RM10)\n9. Wei Hun \u2014 31 pts (\u2212RM10)\n10. Boon \u2014 29 pts (\u2212RM10)\n11. Soon Lee \u2014 27 pts (\u2212RM10)\n12. Way Shoon \u2014 18 pts (\u2212RM10)\n\nNOVEMBER \u2014 RUNNING\nNovember is 2 of 3 gameweeks in \u2014 RM180 in the pot, 1 gameweek left.\n1. Zahir \u2014 123 pts\n2. Boon \u2014 107 pts\n3. Jack \u2014 107 pts\nZahir would take RM111 if it held \u2014 would, not is. Nothing settles until GW12 is final.\n\nSEASON SO FAR\n1. Jack \u2014 707 pts\n2. Sam \u2014 685 pts (22 behind)\n3. Soon Lee \u2014 684 pts (23 behind)\nJack leads by 22 after 11 gameweeks.\n\nGW12 deadline: Sat 28 Nov, 02:30 MYT.\n"
+  "footer": "GW13 deadline: Wed 2 Dec, 02:30 MYT.",
+  "text": "SuperF \u00b7 GW11 settled \u00b7 Mon 23 Nov\n\nGW11\nZahir takes GW11 on 53 pts and is owed RM74.\nChris is second on 43 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Zahir \u2014 53 pts (+RM74)\n2. Chris \u2014 43 pts (+RM26)\n3. Calvin \u2014 39 pts (\u2212RM10)\n4. Noel \u2014 39 pts (\u2212RM10)\n5. Wei Chen \u2014 39 pts (\u2212RM10)\n6. Sam \u2014 35 pts (\u2212RM10)\n7. Jack \u2014 34 pts (\u2212RM10)\n8. Tian Pin \u2014 34 pts (\u2212RM10)\n9. Wei Hun \u2014 31 pts (\u2212RM10)\n10. Boon \u2014 29 pts (\u2212RM10)\n11. Soon Lee \u2014 27 pts (\u2212RM10)\n12. Way Shoon \u2014 18 pts (\u2212RM10)\n\nNOVEMBER \u2014 RUNNING\nNovember is 2 of 3 gameweeks in \u2014 RM180 in the pot, 1 gameweek left.\n1. Zahir \u2014 123 pts\n2. Boon \u2014 107 pts\n3. Jack \u2014 107 pts\nZahir would take RM111 if it held \u2014 would, not is. Nothing settles until GW12 is final.\n\nSEASON SO FAR\n1. Jack \u2014 707 pts\n2. Sam \u2014 685 pts (22 behind)\n3. Soon Lee \u2014 684 pts (23 behind)\nJack leads by 22 after 11 gameweeks.\n\nGW13 deadline: Wed 2 Dec, 02:30 MYT.\n"
  }
 }
