@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:33:01Z",
+ "generated_at": "2026-11-29T15:23:31Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -2264,11 +2264,11 @@
     "ko": "2026-11-29T12:00:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 114
    },
    {
@@ -2277,9 +2277,9 @@
     "ko": "2026-11-29T14:05:00Z",
     "dh": 3,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 1,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 112
@@ -2290,9 +2290,9 @@
     "ko": "2026-11-29T14:05:00Z",
     "dh": 2,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 2,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 113
@@ -2303,9 +2303,9 @@
     "ko": "2026-11-29T14:05:00Z",
     "dh": 3,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 1,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 115
@@ -2316,9 +2316,9 @@
     "ko": "2026-11-29T14:05:00Z",
     "dh": 3,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 1,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 120
@@ -5831,20 +5831,20 @@
   {
    "pos": 4,
    "team": 14,
-   "p": 11,
+   "p": 12,
    "w": 6,
-   "d": 3,
+   "d": 4,
    "l": 2,
-   "gf": 18,
-   "ga": 10,
+   "gf": 19,
+   "ga": 11,
    "gd": 8,
-   "pts": 21,
+   "pts": 22,
    "form": [
-    "W",
     "W",
     "L",
     "W",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
@@ -5906,6 +5906,25 @@
   },
   {
    "pos": 8,
+   "team": 9,
+   "p": 12,
+   "w": 4,
+   "d": 5,
+   "l": 3,
+   "gf": 13,
+   "ga": 15,
+   "gd": -2,
+   "pts": 17,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 9,
    "team": 6,
    "p": 12,
    "w": 5,
@@ -5920,25 +5939,6 @@
     "W",
     "L",
     "L",
-    "L"
-   ]
-  },
-  {
-   "pos": 9,
-   "team": 9,
-   "p": 11,
-   "w": 4,
-   "d": 4,
-   "l": 3,
-   "gf": 12,
-   "ga": 14,
-   "gd": -2,
-   "pts": 16,
-   "form": [
-    "L",
-    "L",
-    "W",
-    "W",
     "L"
    ]
   },
