@@ -196,7 +196,14 @@
   },
   "reasoning": "Tian Pin Lee leads on xP 58.8, but almost all of it is projection \u2014 only 11.0 banked against 47.8 still to come. Wei Hun Wong is the opposite: 29.0 already on the board out of 57.5, the safest money in the league, with Calvert-Lewin's 7.0 the best captain return going. That's why Wei Hun gets the firmer band despite sitting second. Sam Lim is the live threat behind both. Structurally this league is one squad wearing twelve shirts: De Cuyper, Gro\u00df, Tavernier and Calafiori are everywhere, and the ARS v MCI late kickoff decides the Haaland captains, Noel Tan and Way Shoon Lim. Soon Lee Loo's wildcard is a rebuild, not extra bodies."
  },
- "result": null,
+ "result": {
+  "actual_first": "soonlee",
+  "actual_second": "sam",
+  "exact_hit": false,
+  "podium_hit": false,
+  "pair_hit": false,
+  "mean_rank_error": 3.0
+ },
  "record": {
   "played": 0,
   "exact": 0,
