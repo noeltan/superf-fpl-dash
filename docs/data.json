@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:28:06Z",
+ "generated_at": "2026-12-02T01:55:17Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8,9 +8,9 @@
  },
  "current": {
   "season": "2026/27",
-  "gameweek": 12,
-  "next_gw": 13,
-  "state": "final"
+  "gameweek": 13,
+  "next_gw": 14,
+  "state": "live"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -2344,11 +2344,11 @@
     "ko": "2026-12-01T20:00:00Z",
     "dh": 2,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 125
    },
    {
@@ -6020,6 +6020,25 @@
   },
   {
    "pos": 14,
+   "team": 7,
+   "p": 13,
+   "w": 5,
+   "d": 0,
+   "l": 8,
+   "gf": 15,
+   "ga": 24,
+   "gd": -9,
+   "pts": 15,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "pos": 15,
    "team": 18,
    "p": 12,
    "w": 3,
@@ -6038,40 +6057,21 @@
    ]
   },
   {
-   "pos": 15,
+   "pos": 16,
    "team": 12,
-   "p": 12,
+   "p": 13,
    "w": 3,
    "d": 3,
-   "l": 6,
+   "l": 7,
    "gf": 17,
-   "ga": 24,
-   "gd": -7,
+   "ga": 26,
+   "gd": -9,
    "pts": 12,
    "form": [
     "D",
+    "L",
+    "L",
     "D",
-    "L",
-    "L",
-    "D"
-   ]
-  },
-  {
-   "pos": 16,
-   "team": 7,
-   "p": 12,
-   "w": 4,
-   "d": 0,
-   "l": 8,
-   "gf": 13,
-   "ga": 24,
-   "gd": -11,
-   "pts": 12,
-   "form": [
-    "L",
-    "W",
-    "L",
-    "W",
     "L"
    ]
   },
@@ -9871,7 +9871,7 @@
     ]
    }
   ],
-  "footer": "GW13 deadline: Wed 2 Dec, 02:30 MYT.",
-  "text": "SuperF \u00b7 GW12 settled \u00b7 Sun 29 Nov\n\nGW12\nSoon Lee takes GW12 on 58 pts and is owed RM74.\nSam is second on 57 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Soon Lee \u2014 58 pts (+RM74) [wildcard]\n2. Sam \u2014 57 pts (+RM26)\n3. Tian Pin \u2014 54 pts (\u2212RM10)\n4. Noel \u2014 53 pts (\u2212RM10)\n5. Wei Hun \u2014 52 pts (\u2212RM10)\n6. Zahir \u2014 52 pts (\u2212RM10)\n7. Wei Chen \u2014 45 pts (\u2212RM10)\n8. Jack \u2014 43 pts (\u2212RM10)\n9. Calvin \u2014 42 pts (\u2212RM10)\n10. Boon \u2014 37 pts (\u2212RM10)\n11. Way Shoon \u2014 37 pts (\u2212RM10)\n12. Chris \u2014 36 pts (\u2212RM10)\n\nNOVEMBER \u2014 SETTLED\nNovember is settled over GW10\u2013GW12.\nZahir takes the month on 175 pts and is owed RM111.\nNoel is second on 156 and is owed RM39.\nThe other 10 managers owe RM15 each. Pot RM180.\n\nSEASON SO FAR\n1. Jack \u2014 750 pts\n2. Soon Lee \u2014 742 pts (8 behind)\n3. Sam \u2014 742 pts (8 behind)\nJack leads by 8 after 12 gameweeks.\n\nGW13 deadline: Wed 2 Dec, 02:30 MYT.\n"
+  "footer": "GW14 deadline: Sat 5 Dec, 19:00 MYT.",
+  "text": "SuperF \u00b7 GW12 settled \u00b7 Sun 29 Nov\n\nGW12\nSoon Lee takes GW12 on 58 pts and is owed RM74.\nSam is second on 57 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Soon Lee \u2014 58 pts (+RM74) [wildcard]\n2. Sam \u2014 57 pts (+RM26)\n3. Tian Pin \u2014 54 pts (\u2212RM10)\n4. Noel \u2014 53 pts (\u2212RM10)\n5. Wei Hun \u2014 52 pts (\u2212RM10)\n6. Zahir \u2014 52 pts (\u2212RM10)\n7. Wei Chen \u2014 45 pts (\u2212RM10)\n8. Jack \u2014 43 pts (\u2212RM10)\n9. Calvin \u2014 42 pts (\u2212RM10)\n10. Boon \u2014 37 pts (\u2212RM10)\n11. Way Shoon \u2014 37 pts (\u2212RM10)\n12. Chris \u2014 36 pts (\u2212RM10)\n\nNOVEMBER \u2014 SETTLED\nNovember is settled over GW10\u2013GW12.\nZahir takes the month on 175 pts and is owed RM111.\nNoel is second on 156 and is owed RM39.\nThe other 10 managers owe RM15 each. Pot RM180.\n\nSEASON SO FAR\n1. Jack \u2014 750 pts\n2. Soon Lee \u2014 742 pts (8 behind)\n3. Sam \u2014 742 pts (8 behind)\nJack leads by 8 after 12 gameweeks.\n\nGW14 deadline: Sat 5 Dec, 19:00 MYT.\n"
  }
 }
