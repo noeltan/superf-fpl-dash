@@ -1,0 +1,204 @@
+{
+ "gw": 13,
+ "generated_at": "2026-12-03T19:51:34Z",
+ "model": "claude-opus-5",
+ "mode": "mid_round",
+ "mid_round": {
+  "as_of": "2026-12-03T19:51:34Z",
+  "played": 9,
+  "remaining": 1,
+  "total": 10
+ },
+ "projections": [
+  {
+   "manager": "tianpin",
+   "xp": 65.5,
+   "captain": "Tavernier",
+   "captain_xp": 1.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BOU",
+    "players": 3
+   },
+   "chip": "wildcard",
+   "squad": 11,
+   "banked": 60.0,
+   "remaining": 5.5
+  },
+  {
+   "manager": "sam",
+   "xp": 60.5,
+   "captain": "Wirtz",
+   "captain_xp": 10.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "banked": 55.0,
+   "remaining": 5.5
+  },
+  {
+   "manager": "soonlee",
+   "xp": 53.8,
+   "captain": "Wirtz",
+   "captain_xp": 10.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 49.0,
+   "remaining": 4.8
+  },
+  {
+   "manager": "shaikzahir",
+   "xp": 52.7,
+   "captain": "Isak",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 43.0,
+   "remaining": 9.7
+  },
+  {
+   "manager": "jack",
+   "xp": 50.8,
+   "captain": "Isak",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 46.0,
+   "remaining": 4.8
+  },
+  {
+   "manager": "noel",
+   "xp": 50.3,
+   "captain": "Haaland",
+   "captain_xp": 8.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 40.0,
+   "remaining": 10.3
+  },
+  {
+   "manager": "chris",
+   "xp": 49.2,
+   "captain": "Haaland",
+   "captain_xp": 8.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 3
+   },
+   "banked": 40.0,
+   "remaining": 9.2
+  },
+  {
+   "manager": "weihun",
+   "xp": 48.8,
+   "captain": "Haaland",
+   "captain_xp": 8.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 44.0,
+   "remaining": 4.8
+  },
+  {
+   "manager": "weichenlim",
+   "xp": 47.8,
+   "captain": "Wirtz",
+   "captain_xp": 10.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 43.0,
+   "remaining": 4.8
+  },
+  {
+   "manager": "boonsiang",
+   "xp": 44.2,
+   "captain": "Palmer",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "AVL",
+    "players": 2
+   },
+   "banked": 40.0,
+   "remaining": 4.2
+  },
+  {
+   "manager": "wayshoonlim",
+   "xp": 41.5,
+   "captain": "Haaland",
+   "captain_xp": 8.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 3
+   },
+   "banked": 36.0,
+   "remaining": 5.5
+  },
+  {
+   "manager": "calvinfoo",
+   "xp": 36.0,
+   "captain": "Rogers",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "chip": "3xc",
+   "squad": 11,
+   "banked": 36.0,
+   "remaining": 0.0
+  }
+ ],
+ "call": {
+  "first": {
+   "manager": "tianpin",
+   "confidence": "high"
+  },
+  "second": {
+   "manager": "sam",
+   "confidence": "medium"
+  },
+  "agrees_with_projection": true,
+  "swing_player": {
+   "name": "Van Hecke",
+   "owned_by": [
+    "noel",
+    "sam",
+    "tianpin",
+    "shaikzahir",
+    "wayshoonlim"
+   ],
+   "why": "He is the only live asset for both Tian Pin Lee and Sam Lim, and a Brighton defender at Spurs is clean-sheet-or-nothing; Shaik Zahir needs him plus Kudus to haul to close the gap."
+  },
+  "reasoning": "Tian Pin Lee leads on banked points, not projection \u2014 money already in the bank from a wildcarded squad, with only Van Hecke at Tottenham left. Sam Lim is second and also live solely through Van Hecke, so the same player moves both and the gap between them is fairly stable. The genuine threat to Sam is Shaik Zahir, further back on banked but holding Van Hecke and Kudus, the biggest remaining projection in the league. Noel Tan and Christopher Chin each have two in TOT-FUL too. That is the structural risk: everything rides on one kickoff. No captain divergence left to resolve \u2014 Wirtz, Haaland and Calvin Foo's tripled Rogers have all played, and Foo's chip is already spent."
+ },
+ "result": null,
+ "record": {
+  "played": 0,
+  "exact": 0,
+  "podium": 0,
+  "pair": 0
+ }
+}
