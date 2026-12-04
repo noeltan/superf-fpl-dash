@@ -194,7 +194,14 @@
   },
   "reasoning": "Tian Pin Lee leads on banked points, not projection \u2014 money already in the bank from a wildcarded squad, with only Van Hecke at Tottenham left. Sam Lim is second and also live solely through Van Hecke, so the same player moves both and the gap between them is fairly stable. The genuine threat to Sam is Shaik Zahir, further back on banked but holding Van Hecke and Kudus, the biggest remaining projection in the league. Noel Tan and Christopher Chin each have two in TOT-FUL too. That is the structural risk: everything rides on one kickoff. No captain divergence left to resolve \u2014 Wirtz, Haaland and Calvin Foo's tripled Rogers have all played, and Foo's chip is already spent."
  },
- "result": null,
+ "result": {
+  "actual_first": "tianpin",
+  "actual_second": "weihun",
+  "exact_hit": true,
+  "podium_hit": true,
+  "pair_hit": false,
+  "mean_rank_error": 1.5
+ },
  "record": {
   "played": 0,
   "exact": 0,
