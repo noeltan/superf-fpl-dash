@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:37:02Z",
+ "generated_at": "2026-12-05T15:27:08Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8,9 +8,9 @@
  },
  "current": {
   "season": "2026/27",
-  "gameweek": 13,
-  "next_gw": 14,
-  "state": "final"
+  "gameweek": 14,
+  "next_gw": 15,
+  "state": "live"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -2476,11 +2476,11 @@
     "ko": "2026-12-05T12:30:00Z",
     "dh": 4,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 3,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 134
    },
    {
@@ -2489,9 +2489,9 @@
     "ko": "2026-12-05T15:00:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 1,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 131
@@ -2502,9 +2502,9 @@
     "ko": "2026-12-05T15:00:00Z",
     "dh": 2,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 0,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 132
@@ -2515,9 +2515,9 @@
     "ko": "2026-12-05T15:00:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 0,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 136
@@ -2530,7 +2530,7 @@
     "da": 3,
     "hs": null,
     "as": null,
-    "started": false,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 137
@@ -5812,20 +5812,20 @@
   {
    "pos": 3,
    "team": 14,
-   "p": 13,
+   "p": 14,
    "w": 7,
    "d": 4,
-   "l": 2,
+   "l": 3,
    "gf": 21,
-   "ga": 12,
-   "gd": 9,
+   "ga": 15,
+   "gd": 6,
    "pts": 25,
    "form": [
-    "L",
     "W",
     "W",
     "D",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -5868,6 +5868,25 @@
   },
   {
    "pos": 6,
+   "team": 6,
+   "p": 14,
+   "w": 7,
+   "d": 1,
+   "l": 6,
+   "gf": 27,
+   "ga": 24,
+   "gd": 3,
+   "pts": 22,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "pos": 7,
    "team": 4,
    "p": 13,
    "w": 5,
@@ -5886,7 +5905,7 @@
    ]
   },
   {
-   "pos": 7,
+   "pos": 8,
    "team": 13,
    "p": 13,
    "w": 5,
@@ -5905,7 +5924,7 @@
    ]
   },
   {
-   "pos": 8,
+   "pos": 9,
    "team": 19,
    "p": 13,
    "w": 5,
@@ -5921,25 +5940,6 @@
     "W",
     "W",
     "D"
-   ]
-  },
-  {
-   "pos": 9,
-   "team": 6,
-   "p": 13,
-   "w": 6,
-   "d": 1,
-   "l": 6,
-   "gf": 24,
-   "ga": 24,
-   "gd": 0,
-   "pts": 19,
-   "form": [
-    "W",
-    "L",
-    "L",
-    "L",
-    "W"
    ]
   },
   {
@@ -10127,7 +10127,7 @@
     ]
    }
   ],
-  "footer": "GW14 deadline: Sat 5 Dec, 19:00 MYT.",
-  "text": "SuperF \u00b7 GW13 settled \u00b7 Thu 3 Dec\n\nGW13\nTian Pin takes GW13 on 60 pts and is owed RM74.\nWei Hun is second on 58 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Tian Pin \u2014 60 pts (+RM74) [wildcard]\n2. Wei Hun \u2014 58 pts (+RM26)\n3. Soon Lee \u2014 57 pts (\u2212RM10)\n4. Jack \u2014 55 pts (\u2212RM10)\n5. Sam \u2014 55 pts (\u2212RM10)\n6. Wei Chen \u2014 49 pts (\u2212RM10)\n7. Noel \u2014 47 pts (\u2212RM10)\n8. Zahir \u2014 44 pts (\u2212RM10)\n9. Chris \u2014 43 pts (\u2212RM10)\n10. Way Shoon \u2014 42 pts (\u2212RM10)\n11. Boon \u2014 41 pts (\u2212RM10)\n12. Calvin \u2014 38 pts (\u2212RM10) [3xc]\n\nDECEMBER \u2014 RUNNING\nDecember is 1 of 6 gameweeks in \u2014 RM360 in the pot, 5 gameweeks left.\n1. Tian Pin \u2014 60 pts\n2. Wei Hun \u2014 58 pts\n3. Soon Lee \u2014 57 pts\nTian Pin would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Jack \u2014 805 pts\n2. Soon Lee \u2014 799 pts (6 behind)\n3. Sam \u2014 797 pts (8 behind)\nJack leads by 6 after 13 gameweeks.\n\nGW14 deadline: Sat 5 Dec, 19:00 MYT.\n"
+  "footer": "GW15 deadline: Sat 12 Dec, 21:30 MYT.",
+  "text": "SuperF \u00b7 GW13 settled \u00b7 Thu 3 Dec\n\nGW13\nTian Pin takes GW13 on 60 pts and is owed RM74.\nWei Hun is second on 58 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Tian Pin \u2014 60 pts (+RM74) [wildcard]\n2. Wei Hun \u2014 58 pts (+RM26)\n3. Soon Lee \u2014 57 pts (\u2212RM10)\n4. Jack \u2014 55 pts (\u2212RM10)\n5. Sam \u2014 55 pts (\u2212RM10)\n6. Wei Chen \u2014 49 pts (\u2212RM10)\n7. Noel \u2014 47 pts (\u2212RM10)\n8. Zahir \u2014 44 pts (\u2212RM10)\n9. Chris \u2014 43 pts (\u2212RM10)\n10. Way Shoon \u2014 42 pts (\u2212RM10)\n11. Boon \u2014 41 pts (\u2212RM10)\n12. Calvin \u2014 38 pts (\u2212RM10) [3xc]\n\nDECEMBER \u2014 RUNNING\nDecember is 1 of 6 gameweeks in \u2014 RM360 in the pot, 5 gameweeks left.\n1. Tian Pin \u2014 60 pts\n2. Wei Hun \u2014 58 pts\n3. Soon Lee \u2014 57 pts\nTian Pin would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Jack \u2014 805 pts\n2. Soon Lee \u2014 799 pts (6 behind)\n3. Sam \u2014 797 pts (8 behind)\nJack leads by 6 after 13 gameweeks.\n\nGW15 deadline: Sat 12 Dec, 21:30 MYT.\n"
  }
 }
