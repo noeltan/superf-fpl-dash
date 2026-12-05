@@ -1,207 +1,198 @@
 {
- "gw": 13,
- "generated_at": "2026-12-03T19:51:34Z",
+ "gw": 14,
+ "generated_at": "2026-12-05T21:26:17Z",
  "model": "claude-opus-5",
  "mode": "mid_round",
  "mid_round": {
-  "as_of": "2026-12-03T19:51:34Z",
-  "played": 9,
-  "remaining": 1,
+  "as_of": "2026-12-05T21:26:17Z",
+  "played": 7,
+  "remaining": 3,
   "total": 10
  },
  "projections": [
   {
-   "manager": "tianpin",
-   "xp": 65.5,
+   "manager": "sam",
+   "xp": 61.4,
+   "captain": "Calvert-Lewin",
+   "captain_xp": 13.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "banked": 47.0,
+   "remaining": 14.4
+  },
+  {
+   "manager": "soonlee",
+   "xp": 59.6,
+   "captain": "Barnes",
+   "captain_xp": 5.8,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 44.0,
+   "remaining": 15.6
+  },
+  {
+   "manager": "jack",
+   "xp": 55.9,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BOU",
+    "players": 2
+   },
+   "banked": 46.0,
+   "remaining": 9.9
+  },
+  {
+   "manager": "weihun",
+   "xp": 53.9,
    "captain": "Tavernier",
-   "captain_xp": 1.0,
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BOU",
+    "players": 2
+   },
+   "banked": 44.0,
+   "remaining": 9.9
+  },
+  {
+   "manager": "calvinfoo",
+   "xp": 53.9,
+   "captain": "Evanilson",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 36.0,
+   "remaining": 17.9
+  },
+  {
+   "manager": "shaikzahir",
+   "xp": 48.8,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 43.0,
+   "remaining": 5.8
+  },
+  {
+   "manager": "chris",
+   "xp": 47.4,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 3
+   },
+   "banked": 26.0,
+   "remaining": 21.4
+  },
+  {
+   "manager": "tianpin",
+   "xp": 45.3,
+   "captain": "Barnes",
+   "captain_xp": 5.8,
    "hits": 0,
    "concentration": {
     "club": "BOU",
     "players": 3
    },
-   "chip": "wildcard",
-   "squad": 11,
-   "banked": 60.0,
-   "remaining": 5.5
-  },
-  {
-   "manager": "sam",
-   "xp": 60.5,
-   "captain": "Wirtz",
-   "captain_xp": 10.0,
-   "hits": 0,
-   "concentration": {
-    "club": "BHA",
-    "players": 2
-   },
-   "banked": 55.0,
-   "remaining": 5.5
-  },
-  {
-   "manager": "soonlee",
-   "xp": 53.8,
-   "captain": "Wirtz",
-   "captain_xp": 10.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 2
-   },
-   "banked": 49.0,
-   "remaining": 4.8
-  },
-  {
-   "manager": "shaikzahir",
-   "xp": 52.7,
-   "captain": "Isak",
-   "captain_xp": 2.0,
-   "hits": 0,
-   "concentration": {
-    "club": "BHA",
-    "players": 3
-   },
-   "banked": 43.0,
-   "remaining": 9.7
-  },
-  {
-   "manager": "jack",
-   "xp": 50.8,
-   "captain": "Isak",
-   "captain_xp": 2.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 2
-   },
-   "banked": 46.0,
-   "remaining": 4.8
-  },
-  {
-   "manager": "noel",
-   "xp": 50.3,
-   "captain": "Haaland",
-   "captain_xp": 8.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 2
-   },
-   "banked": 40.0,
-   "remaining": 10.3
-  },
-  {
-   "manager": "chris",
-   "xp": 49.2,
-   "captain": "Haaland",
-   "captain_xp": 8.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 3
-   },
-   "banked": 40.0,
-   "remaining": 9.2
-  },
-  {
-   "manager": "weihun",
-   "xp": 48.8,
-   "captain": "Haaland",
-   "captain_xp": 8.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 2
-   },
-   "banked": 44.0,
-   "remaining": 4.8
+   "banked": 28.0,
+   "remaining": 17.3
   },
   {
    "manager": "weichenlim",
-   "xp": 47.8,
-   "captain": "Wirtz",
-   "captain_xp": 10.0,
+   "xp": 45.1,
+   "captain": "N.Jackson",
+   "captain_xp": 1.0,
    "hits": 0,
    "concentration": {
     "club": "ARS",
     "players": 2
    },
-   "banked": 43.0,
-   "remaining": 4.8
+   "banked": 33.0,
+   "remaining": 12.1
+  },
+  {
+   "manager": "noel",
+   "xp": 44.2,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 27.0,
+   "remaining": 17.2
+  },
+  {
+   "manager": "wayshoonlim",
+   "xp": 43.9,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "banked": 36.0,
+   "remaining": 7.9
   },
   {
    "manager": "boonsiang",
-   "xp": 44.2,
-   "captain": "Palmer",
-   "captain_xp": 2.0,
+   "xp": 32.9,
+   "captain": "N.Jackson",
+   "captain_xp": 1.0,
    "hits": 0,
    "concentration": {
     "club": "AVL",
     "players": 2
    },
-   "banked": 40.0,
-   "remaining": 4.2
-  },
-  {
-   "manager": "wayshoonlim",
-   "xp": 41.5,
-   "captain": "Haaland",
-   "captain_xp": 8.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 3
-   },
-   "banked": 36.0,
-   "remaining": 5.5
-  },
-  {
-   "manager": "calvinfoo",
-   "xp": 36.0,
-   "captain": "Rogers",
-   "captain_xp": 2.0,
-   "hits": 0,
-   "concentration": {
-    "club": "ARS",
-    "players": 2
-   },
-   "chip": "3xc",
-   "squad": 11,
-   "banked": 36.0,
-   "remaining": 0.0
+   "banked": 23.0,
+   "remaining": 9.9
   }
  ],
  "call": {
   "first": {
-   "manager": "tianpin",
-   "confidence": "high"
-  },
-  "second": {
    "manager": "sam",
    "confidence": "medium"
   },
+  "second": {
+   "manager": "soonlee",
+   "confidence": "low"
+  },
   "agrees_with_projection": true,
   "swing_player": {
-   "name": "Van Hecke",
+   "name": "Barnes",
    "owned_by": [
-    "noel",
+    "jack",
     "sam",
+    "weihun",
+    "soonlee",
     "tianpin",
-    "shaikzahir",
-    "wayshoonlim"
+    "calvinfoo",
+    "shaikzahir"
    ],
-   "why": "He is the only live asset for both Tian Pin Lee and Sam Lim, and a Brighton defender at Spurs is clean-sheet-or-nothing; Shaik Zahir needs him plus Kudus to haul to close the gap."
+   "why": "Seven of the twelve own him and Soon Lee Loo and Tian Pin Lee have the armband on him against Sunderland. A Barnes haul doubles for Soon Lee Loo and lifts him over Sam Lim; a blank leaves Sam's banked total untouchable."
   },
-  "reasoning": "Tian Pin Lee leads on banked points, not projection \u2014 money already in the bank from a wildcarded squad, with only Van Hecke at Tottenham left. Sam Lim is second and also live solely through Van Hecke, so the same player moves both and the gap between them is fairly stable. The genuine threat to Sam is Shaik Zahir, further back on banked but holding Van Hecke and Kudus, the biggest remaining projection in the league. Noel Tan and Christopher Chin each have two in TOT-FUL too. That is the structural risk: everything rides on one kickoff. No captain divergence left to resolve \u2014 Wirtz, Haaland and Calvin Foo's tripled Rogers have all played, and Foo's chip is already spent."
+  "reasoning": "Sam Lim leads on the right kind of points: most of his xP is banked, with only Barnes, Van Hecke and Raya left. That is a lead you defend rather than chase. Soon Lee Loo is the live threat \u2014 barely behind on banked, with Barnes captained at Newcastle against Sunderland and Hall alongside him, so one Barnes goal flips the top two. Jack Siah and Wei Hun Wong sit close but their remaining projection is thin, and Wei Hun Wong captained Tavernier, barely worth the armband. Christopher Chin has the biggest unplayed pile \u2014 three Arsenal men plus Kinsky at Spurs \u2014 but too little banked. Watch the north London kickoff for Calafiori."
  },
- "result": {
-  "actual_first": "tianpin",
-  "actual_second": "weihun",
-  "exact_hit": true,
-  "podium_hit": true,
-  "pair_hit": false,
-  "mean_rank_error": 1.5
- },
+ "result": null,
  "record": {
   "played": 0,
   "exact": 0,
