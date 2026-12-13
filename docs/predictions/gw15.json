@@ -1,0 +1,212 @@
+{
+ "gw": 15,
+ "generated_at": "2026-12-13T05:20:09Z",
+ "model": null,
+ "mode": "mid_round",
+ "mid_round": {
+  "as_of": "2026-12-13T05:20:09Z",
+  "played": 4,
+  "remaining": 6,
+  "total": 10
+ },
+ "projections": [
+  {
+   "manager": "noel",
+   "xp": 80.7,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BOU",
+    "players": 3
+   },
+   "chip": "bboost",
+   "squad": 15,
+   "banked": 36.0,
+   "remaining": 44.7
+  },
+  {
+   "manager": "weihun",
+   "xp": 58.4,
+   "captain": "B.Fernandes",
+   "captain_xp": 5.6,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "chip": "freehit",
+   "squad": 11,
+   "banked": 23.0,
+   "remaining": 35.4
+  },
+  {
+   "manager": "boonsiang",
+   "xp": 58.1,
+   "captain": "Gibbs-White",
+   "captain_xp": 5.5,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "banked": 17.0,
+   "remaining": 41.1
+  },
+  {
+   "manager": "weichenlim",
+   "xp": 56.8,
+   "captain": "Wirtz",
+   "captain_xp": 3.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 22.0,
+   "remaining": 34.8
+  },
+  {
+   "manager": "chris",
+   "xp": 55.2,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "chip": "freehit",
+   "squad": 11,
+   "banked": 18.0,
+   "remaining": 37.2
+  },
+  {
+   "manager": "calvinfoo",
+   "xp": 54.2,
+   "captain": "Isak",
+   "captain_xp": 2.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 32.0,
+   "remaining": 22.2
+  },
+  {
+   "manager": "wayshoonlim",
+   "xp": 53.3,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 2
+   },
+   "banked": 26.0,
+   "remaining": 27.3
+  },
+  {
+   "manager": "soonlee",
+   "xp": 53.2,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 21.0,
+   "remaining": 32.2
+  },
+  {
+   "manager": "shaikzahir",
+   "xp": 52.7,
+   "captain": "Barnes",
+   "captain_xp": 3.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 22.0,
+   "remaining": 30.7
+  },
+  {
+   "manager": "sam",
+   "xp": 51.6,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "ARS",
+    "players": 2
+   },
+   "banked": 20.0,
+   "remaining": 31.6
+  },
+  {
+   "manager": "tianpin",
+   "xp": 50.3,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BOU",
+    "players": 2
+   },
+   "banked": 18.0,
+   "remaining": 32.3
+  },
+  {
+   "manager": "jack",
+   "xp": 49.3,
+   "captain": "Haaland",
+   "captain_xp": 6.0,
+   "hits": 0,
+   "concentration": {
+    "club": "BHA",
+    "players": 3
+   },
+   "banked": 23.0,
+   "remaining": 26.3
+  }
+ ],
+ "call": {
+  "first": {
+   "manager": "noel",
+   "confidence": "low"
+  },
+  "second": {
+   "manager": "weihun",
+   "confidence": "low"
+  },
+  "agrees_with_projection": true,
+  "swing_player": {
+   "name": "De Cuyper",
+   "owned_by": [
+    "noel",
+    "sam",
+    "weihun",
+    "soonlee",
+    "boonsiang",
+    "tianpin",
+    "chris",
+    "calvinfoo",
+    "shaikzahir",
+    "weichenlim",
+    "wayshoonlim"
+   ],
+   "why": "the most shared player still to play"
+  },
+  "reasoning": "No model call this week, so this is the projection ranking as it stands: Noel Tan ahead of Wei Hun Wong. Confidence is low by default when nothing has looked at the fixtures."
+ },
+ "result": null,
+ "record": {
+  "played": 0,
+  "exact": 0,
+  "podium": 0,
+  "pair": 0
+ }
+}
