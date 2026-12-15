@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:15:45Z",
+ "generated_at": "2026-12-15T15:56:40Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -10,7 +10,7 @@
   "season": "2026/27",
   "gameweek": 15,
   "next_gw": 16,
-  "state": "provisional"
+  "state": "final"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -2611,7 +2611,7 @@
     "hs": 0,
     "as": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 145
    },
@@ -2624,7 +2624,7 @@
     "hs": 0,
     "as": 3,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 147
    },
@@ -2637,7 +2637,7 @@
     "hs": 0,
     "as": 0,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 148
    },
@@ -2650,7 +2650,7 @@
     "hs": 3,
     "as": 3,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 149
    },
@@ -2663,7 +2663,7 @@
     "hs": 4,
     "as": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 141
    },
@@ -2676,7 +2676,7 @@
     "hs": 2,
     "as": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 142
    },
@@ -2689,7 +2689,7 @@
     "hs": 2,
     "as": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 150
    },
@@ -2702,7 +2702,7 @@
     "hs": 0,
     "as": 6,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 143
    },
@@ -2715,7 +2715,7 @@
     "hs": 2,
     "as": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 144
    },
@@ -2728,7 +2728,7 @@
     "hs": 2,
     "as": 0,
     "started": true,
-    "finished": false,
+    "finished": true,
     "finished_provisional": true,
     "id": 146
    }
@@ -7756,212 +7756,127 @@
    "pot": 120,
    "tiebreak": null,
    "bonus_change": null
+  },
+  {
+   "gw": 15,
+   "month": "DEC",
+   "note": null,
+   "scores": {
+    "noel": {
+     "points": 55,
+     "hits": 0,
+     "transfers": 1,
+     "chip": "bboost",
+     "did_not_set": false,
+     "active": true
+    },
+    "jack": {
+     "points": 63,
+     "hits": 0,
+     "transfers": 1,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "sam": {
+     "points": 69,
+     "hits": 0,
+     "transfers": 0,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "weihun": {
+     "points": 49,
+     "hits": 0,
+     "transfers": 0,
+     "chip": "freehit",
+     "did_not_set": false,
+     "active": true
+    },
+    "soonlee": {
+     "points": 46,
+     "hits": 0,
+     "transfers": 1,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "boonsiang": {
+     "points": 56,
+     "hits": 0,
+     "transfers": 1,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "tianpin": {
+     "points": 62,
+     "hits": 0,
+     "transfers": 1,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "chris": {
+     "points": 69,
+     "hits": 0,
+     "transfers": 0,
+     "chip": "freehit",
+     "did_not_set": false,
+     "active": true
+    },
+    "calvinfoo": {
+     "points": 60,
+     "hits": 0,
+     "transfers": 2,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "shaikzahir": {
+     "points": 59,
+     "hits": 0,
+     "transfers": 3,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "weichenlim": {
+     "points": 68,
+     "hits": 0,
+     "transfers": 0,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    },
+    "wayshoonlim": {
+     "points": 75,
+     "hits": 0,
+     "transfers": 0,
+     "chip": null,
+     "did_not_set": false,
+     "active": true
+    }
+   },
+   "winners": [
+    "wayshoonlim"
+   ],
+   "runners_up": [
+    "chris"
+   ],
+   "winner_net": 7400,
+   "runner_up_net": 2600,
+   "pot": 120,
+   "tiebreak": null,
+   "bonus_change": {
+    "from": "weichenlim",
+    "to": "wayshoonlim",
+    "at": "2026-12-14"
+   }
   }
  ],
- "provisional": {
-  "gw": 15,
-  "observed_at": "2026-12-15T01:15:45Z",
-  "leader": "weichenlim",
-  "runner_up": "wayshoonlim",
-  "margin": 3,
-  "pot": 120,
-  "net": [
-   74,
-   26
-  ],
-  "scores": {
-   "boonsiang": {
-    "points": 54,
-    "hits": 0,
-    "chip": null
-   },
-   "calvinfoo": {
-    "points": 60,
-    "hits": 0,
-    "chip": null
-   },
-   "chris": {
-    "points": 62,
-    "hits": 0,
-    "chip": "freehit"
-   },
-   "jack": {
-    "points": 63,
-    "hits": 0,
-    "chip": null
-   },
-   "noel": {
-    "points": 55,
-    "hits": 0,
-    "chip": "bboost"
-   },
-   "sam": {
-    "points": 61,
-    "hits": 0,
-    "chip": null
-   },
-   "shaikzahir": {
-    "points": 59,
-    "hits": 0,
-    "chip": null
-   },
-   "soonlee": {
-    "points": 44,
-    "hits": 0,
-    "chip": null
-   },
-   "tianpin": {
-    "points": 54,
-    "hits": 0,
-    "chip": null
-   },
-   "wayshoonlim": {
-    "points": 65,
-    "hits": 0,
-    "chip": null
-   },
-   "weichenlim": {
-    "points": 68,
-    "hits": 0,
-    "chip": null
-   },
-   "weihun": {
-    "points": 49,
-    "hits": 0,
-    "chip": "freehit"
-   }
-  },
-  "order": [
-   "weichenlim",
-   "wayshoonlim",
-   "jack",
-   "chris",
-   "sam",
-   "calvinfoo",
-   "shaikzahir",
-   "noel",
-   "boonsiang",
-   "tianpin",
-   "weihun",
-   "soonlee"
-  ],
-  "month": {
-   "month": "DEC",
-   "gameweeks": 6,
-   "played": [
-    13,
-    14,
-    15
-   ],
-   "remaining": 3,
-   "stake": 30,
-   "pot": 360,
-   "net": [
-    222,
-    78
-   ],
-   "totals": {
-    "boonsiang": 128,
-    "calvinfoo": 142,
-    "chris": 142,
-    "jack": 168,
-    "noel": 147,
-    "sam": 170,
-    "shaikzahir": 148,
-    "soonlee": 151,
-    "tianpin": 154,
-    "wayshoonlim": 147,
-    "weichenlim": 156,
-    "weihun": 155
-   },
-   "order": [
-    "sam",
-    "jack",
-    "weichenlim",
-    "weihun",
-    "tianpin",
-    "soonlee",
-    "shaikzahir",
-    "noel",
-    "wayshoonlim",
-    "calvinfoo",
-    "chris",
-    "boonsiang"
-   ]
-  },
-  "season": {
-   "round": {
-    "boonsiang": 54,
-    "calvinfoo": 60,
-    "chris": 62,
-    "jack": 63,
-    "noel": 55,
-    "sam": 61,
-    "shaikzahir": 59,
-    "soonlee": 44,
-    "tianpin": 54,
-    "wayshoonlim": 65,
-    "weichenlim": 68,
-    "weihun": 49
-   },
-   "totals": {
-    "boonsiang": 768,
-    "calvinfoo": 809,
-    "chris": 836,
-    "jack": 918,
-    "noel": 835,
-    "sam": 912,
-    "shaikzahir": 844,
-    "soonlee": 893,
-    "tianpin": 820,
-    "wayshoonlim": 840,
-    "weichenlim": 838,
-    "weihun": 873
-   },
-   "order": [
-    "jack",
-    "sam",
-    "soonlee",
-    "weihun",
-    "shaikzahir",
-    "wayshoonlim",
-    "weichenlim",
-    "chris",
-    "noel",
-    "tianpin",
-    "calvinfoo",
-    "boonsiang"
-   ],
-   "behind": {
-    "boonsiang": 150,
-    "calvinfoo": 109,
-    "chris": 82,
-    "jack": 0,
-    "noel": 83,
-    "sam": 6,
-    "shaikzahir": 74,
-    "soonlee": 25,
-    "tianpin": 98,
-    "wayshoonlim": 78,
-    "weichenlim": 80,
-    "weihun": 45
-   },
-   "rank_prev": {
-    "jack": 1,
-    "sam": 2,
-    "soonlee": 3,
-    "weihun": 4,
-    "shaikzahir": 5,
-    "noel": 6,
-    "wayshoonlim": 7,
-    "chris": 8,
-    "weichenlim": 9,
-    "tianpin": 10,
-    "calvinfoo": 11,
-    "boonsiang": 12
-   }
-  }
- },
+ "provisional": null,
  "months": [
   {
    "month": "AUG",
@@ -8267,9 +8182,10 @@
   "closes_gw": 18,
   "played": [
    13,
-   14
+   14,
+   15
   ],
-  "remaining": 4,
+  "remaining": 3,
   "stake": 30,
   "pot": 360,
   "net": [
@@ -8277,101 +8193,102 @@
    78
   ],
   "totals": {
-   "noel": 92,
-   "jack": 105,
-   "sam": 109,
-   "weihun": 106,
-   "soonlee": 107,
-   "boonsiang": 74,
-   "tianpin": 100,
-   "chris": 80,
-   "calvinfoo": 82,
-   "shaikzahir": 89,
-   "weichenlim": 88,
-   "wayshoonlim": 82
+   "noel": 147,
+   "jack": 168,
+   "sam": 178,
+   "weihun": 155,
+   "soonlee": 153,
+   "boonsiang": 130,
+   "tianpin": 162,
+   "chris": 149,
+   "calvinfoo": 142,
+   "shaikzahir": 148,
+   "weichenlim": 156,
+   "wayshoonlim": 157
   },
   "order": [
    "sam",
-   "soonlee",
-   "weihun",
    "jack",
    "tianpin",
-   "noel",
-   "shaikzahir",
-   "weichenlim",
-   "calvinfoo",
    "wayshoonlim",
+   "weichenlim",
+   "weihun",
+   "soonlee",
    "chris",
+   "shaikzahir",
+   "noel",
+   "calvinfoo",
    "boonsiang"
   ],
-  "gap_to_first": 2,
-  "callout": "Sam leads the December pot on 109, 2 clear of Soon Lee, and would take RM222 if it held \u2014 would, not is. 4 gameweeks left; nothing settles until GW18 is final.",
-  "note": "December is 2 of 6 gameweeks in, RM360 in the pot. Nothing settles until the last one is final."
+  "gap_to_first": 10,
+  "callout": "Sam leads the December pot on 178, 10 clear of Jack, and would take RM222 if it held \u2014 would, not is. 3 gameweeks left; nothing settles until GW18 is final.",
+  "note": "December is 3 of 6 gameweeks in, RM360 in the pot. Nothing settles until the last one is final."
  },
  "totals": {
-  "noel": 780,
-  "jack": 855,
-  "sam": 851,
-  "weihun": 824,
-  "soonlee": 849,
-  "boonsiang": 714,
-  "tianpin": 766,
-  "chris": 774,
-  "calvinfoo": 749,
-  "shaikzahir": 785,
-  "weichenlim": 770,
-  "wayshoonlim": 775
+  "noel": 835,
+  "jack": 918,
+  "sam": 920,
+  "weihun": 873,
+  "soonlee": 895,
+  "boonsiang": 770,
+  "tianpin": 828,
+  "chris": 843,
+  "calvinfoo": 809,
+  "shaikzahir": 844,
+  "weichenlim": 838,
+  "wayshoonlim": 850
  },
  "rank": [
-  "jack",
   "sam",
+  "jack",
   "soonlee",
   "weihun",
-  "shaikzahir",
-  "noel",
   "wayshoonlim",
+  "shaikzahir",
   "chris",
   "weichenlim",
+  "noel",
   "tianpin",
   "calvinfoo",
   "boonsiang"
  ],
  "rank_prev": {
   "jack": 1,
-  "soonlee": 2,
-  "sam": 3,
+  "sam": 2,
+  "soonlee": 3,
   "weihun": 4,
   "shaikzahir": 5,
-  "chris": 6,
-  "noel": 7,
-  "wayshoonlim": 8,
+  "noel": 6,
+  "wayshoonlim": 7,
+  "chris": 8,
   "weichenlim": 9,
   "tianpin": 10,
   "calvinfoo": 11,
   "boonsiang": 12
  },
  "behind": {
-  "noel": 75,
-  "jack": 0,
-  "sam": 4,
-  "weihun": 31,
-  "soonlee": 6,
-  "boonsiang": 141,
-  "tianpin": 89,
-  "chris": 81,
-  "calvinfoo": 106,
-  "shaikzahir": 70,
-  "weichenlim": 85,
-  "wayshoonlim": 80
+  "noel": 85,
+  "jack": 2,
+  "sam": 0,
+  "weihun": 47,
+  "soonlee": 25,
+  "boonsiang": 150,
+  "tianpin": 92,
+  "chris": 77,
+  "calvinfoo": 111,
+  "shaikzahir": 76,
+  "weichenlim": 82,
+  "wayshoonlim": 70
  },
  "ledger": {
   "noel": {
-   "weekly": -14000,
+   "weekly": -15000,
    "monthly": -600,
-   "accrued": -14600,
+   "accrued": -15600,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
+    -1000,
     -1000,
     -1000,
     -1000,
@@ -8531,14 +8448,22 @@
      "detail": "45 pts, 5th of 12",
      "amount": -1000,
      "balance": -14600
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "55 pts, 10th of 12",
+     "amount": -1000,
+     "balance": -15600
     }
    ]
   },
   "jack": {
-   "weekly": -3200,
+   "weekly": -4200,
    "monthly": 1200,
-   "accrued": -2000,
-   "projected_season": 62000,
+   "accrued": -3000,
+   "projected_season": 20000,
    "delta_last_gw": -1000,
    "by_gameweek": [
     -1000,
@@ -8551,6 +8476,7 @@
     2600,
     -1000,
     2600,
+    -1000,
     -1000,
     -1000,
     -1000,
@@ -8700,15 +8626,23 @@
      "detail": "50 pts, 3rd of 12",
      "amount": -1000,
      "balance": -2000
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "63 pts, 5th of 12",
+     "amount": -1000,
+     "balance": -3000
     }
    ]
   },
   "sam": {
-   "weekly": 18400,
+   "weekly": 17400,
    "monthly": 2400,
-   "accrued": 20800,
-   "projected_season": 20000,
-   "delta_last_gw": 7400,
+   "accrued": 19800,
+   "projected_season": 62000,
+   "delta_last_gw": -1000,
    "by_gameweek": [
     7400,
     2600,
@@ -8723,7 +8657,8 @@
     -1000,
     2600,
     -1000,
-    7400
+    7400,
+    -1000
    ],
    "statement": [
     {
@@ -8869,13 +8804,21 @@
      "detail": "54 pts, 1st of 12, top score \u2014 70% share",
      "amount": 7400,
      "balance": 20800
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "69 pts, 3rd of 12",
+     "amount": -1000,
+     "balance": 19800
     }
    ]
   },
   "weihun": {
-   "weekly": 5200,
+   "weekly": 4200,
    "monthly": 10800,
-   "accrued": 16000,
+   "accrued": 15000,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
@@ -8892,6 +8835,7 @@
     -1000,
     -1000,
     2600,
+    -1000,
     -1000
    ],
    "statement": [
@@ -9038,15 +8982,23 @@
      "detail": "48 pts, 4th of 12",
      "amount": -1000,
      "balance": 16000
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "49 pts, 11th of 12",
+     "amount": -1000,
+     "balance": 15000
     }
    ]
   },
   "soonlee": {
-   "weekly": 5200,
+   "weekly": 4200,
    "monthly": 3000,
-   "accrued": 8200,
+   "accrued": 7200,
    "projected_season": 8000,
-   "delta_last_gw": 2600,
+   "delta_last_gw": -1000,
    "by_gameweek": [
     2600,
     -1000,
@@ -9061,7 +9013,8 @@
     -1000,
     7400,
     -1000,
-    2600
+    2600,
+    -1000
    ],
    "statement": [
     {
@@ -9207,13 +9160,21 @@
      "detail": "50 pts, 2nd of 12 \u2014 30% share",
      "amount": 2600,
      "balance": 8200
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "46 pts, 12th of 12",
+     "amount": -1000,
+     "balance": 7200
     }
    ]
   },
   "boonsiang": {
-   "weekly": 11200,
+   "weekly": 10200,
    "monthly": -6000,
-   "accrued": 5200,
+   "accrued": 4200,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
@@ -9227,6 +9188,7 @@
     -1000,
     7400,
     7400,
+    -1000,
     -1000,
     -1000,
     -1000,
@@ -9376,13 +9338,21 @@
      "detail": "33 pts, 12th of 12",
      "amount": -1000,
      "balance": 5200
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "56 pts, 9th of 12",
+     "amount": -1000,
+     "balance": 4200
     }
    ]
   },
   "tianpin": {
-   "weekly": -5600,
+   "weekly": -6600,
    "monthly": -6000,
-   "accrued": -11600,
+   "accrued": -12600,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
@@ -9399,6 +9369,7 @@
     -1000,
     -1000,
     7400,
+    -1000,
     -1000
    ],
    "statement": [
@@ -9545,15 +9516,23 @@
      "detail": "40 pts, 8th of 12",
      "amount": -1000,
      "balance": -11600
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "62 pts, 6th of 12",
+     "amount": -1000,
+     "balance": -12600
     }
    ]
   },
   "chris": {
-   "weekly": -10400,
+   "weekly": -7800,
    "monthly": 6600,
-   "accrued": -3800,
+   "accrued": -1200,
    "projected_season": -10000,
-   "delta_last_gw": -1000,
+   "delta_last_gw": 2600,
    "by_gameweek": [
     -1000,
     -1000,
@@ -9568,7 +9547,8 @@
     2600,
     -1000,
     -1000,
-    -1000
+    -1000,
+    2600
    ],
    "statement": [
     {
@@ -9714,13 +9694,21 @@
      "detail": "37 pts, 11th of 12",
      "amount": -1000,
      "balance": -3800
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "69 pts, 2nd of 12 \u2014 30% share",
+     "amount": 2600,
+     "balance": -1200
     }
    ]
   },
   "calvinfoo": {
-   "weekly": -2000,
+   "weekly": -3000,
    "monthly": -6000,
-   "accrued": -8000,
+   "accrued": -9000,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
@@ -9731,6 +9719,7 @@
     7400,
     -1000,
     2600,
+    -1000,
     -1000,
     -1000,
     -1000,
@@ -9883,13 +9872,21 @@
      "detail": "44 pts, 7th of 12",
      "amount": -1000,
      "balance": -8000
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "60 pts, 7th of 12",
+     "amount": -1000,
+     "balance": -9000
     }
    ]
   },
   "shaikzahir": {
-   "weekly": -5600,
+   "weekly": -6600,
    "monthly": 6600,
-   "accrued": 1000,
+   "accrued": 0,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
@@ -9904,6 +9901,7 @@
     -1000,
     -1000,
     7400,
+    -1000,
     -1000,
     -1000,
     -1000
@@ -10052,19 +10050,28 @@
      "detail": "45 pts, 6th of 12",
      "amount": -1000,
      "balance": 1000
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "59 pts, 8th of 12",
+     "amount": -1000,
+     "balance": 0
     }
    ]
   },
   "weichenlim": {
-   "weekly": -5600,
+   "weekly": -6600,
    "monthly": -6000,
-   "accrued": -11600,
+   "accrued": -12600,
    "projected_season": -10000,
    "delta_last_gw": -1000,
    "by_gameweek": [
     -1000,
     -1000,
     7400,
+    -1000,
     -1000,
     -1000,
     -1000,
@@ -10221,15 +10228,23 @@
      "detail": "39 pts, 10th of 12",
      "amount": -1000,
      "balance": -11600
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "68 pts, 4th of 12",
+     "amount": -1000,
+     "balance": -12600
     }
    ]
   },
   "wayshoonlim": {
-   "weekly": 6400,
+   "weekly": 13800,
    "monthly": -6000,
-   "accrued": 400,
+   "accrued": 7800,
    "projected_season": -10000,
-   "delta_last_gw": -1000,
+   "delta_last_gw": 7400,
    "by_gameweek": [
     -1000,
     7400,
@@ -10244,7 +10259,8 @@
     -1000,
     -1000,
     -1000,
-    -1000
+    -1000,
+    7400
    ],
    "statement": [
     {
@@ -10390,6 +10406,14 @@
      "detail": "40 pts, 9th of 12",
      "amount": -1000,
      "balance": 400
+    },
+    {
+     "date": "2026-12-14",
+     "type": "weekly",
+     "gw": 15,
+     "detail": "75 pts, 1st of 12, top score \u2014 70% share",
+     "amount": 7400,
+     "balance": 7800
     }
    ]
   }
@@ -10401,27 +10425,32 @@
    {
     "from": "noel",
     "to": "sam",
-    "amount": 14600
+    "amount": 15600
    },
    {
     "from": "tianpin",
     "to": "sam",
-    "amount": 6200
+    "amount": 4200
    },
    {
     "from": "tianpin",
     "to": "weihun",
-    "amount": 5400
+    "amount": 8400
    },
    {
     "from": "weichenlim",
     "to": "weihun",
-    "amount": 10600
+    "amount": 6600
    },
    {
     "from": "weichenlim",
-    "to": "soonlee",
-    "amount": 1000
+    "to": "wayshoonlim",
+    "amount": 6000
+   },
+   {
+    "from": "calvinfoo",
+    "to": "wayshoonlim",
+    "amount": 1800
    },
    {
     "from": "calvinfoo",
@@ -10429,45 +10458,30 @@
     "amount": 7200
    },
    {
-    "from": "calvinfoo",
+    "from": "jack",
     "to": "boonsiang",
-    "amount": 800
+    "amount": 3000
    },
    {
     "from": "chris",
     "to": "boonsiang",
-    "amount": 3800
-   },
-   {
-    "from": "jack",
-    "to": "boonsiang",
-    "amount": 600
-   },
-   {
-    "from": "jack",
-    "to": "shaikzahir",
-    "amount": 1000
-   },
-   {
-    "from": "jack",
-    "to": "wayshoonlim",
-    "amount": 400
+    "amount": 1200
    }
   ]
  },
  "podiums": {
   "noel": 2,
   "jack": 6,
-  "sam": 5,
+  "sam": 6,
   "weihun": 4,
   "soonlee": 7,
   "boonsiang": 3,
   "tianpin": 2,
-  "chris": 3,
+  "chris": 4,
   "calvinfoo": 4,
   "shaikzahir": 2,
   "weichenlim": 1,
-  "wayshoonlim": 3
+  "wayshoonlim": 4
  },
  "weeks_won": {
   "noel": 0,
@@ -10481,10 +10495,10 @@
   "calvinfoo": 1,
   "shaikzahir": 1,
   "weichenlim": 1,
-  "wayshoonlim": 2
+  "wayshoonlim": 3
  },
  "stats": {
-  "avg_points": 791.0,
+  "avg_points": 851.9,
   "high": {
    "gw": 2,
    "manager": "wayshoonlim",
@@ -10492,7 +10506,7 @@
   }
  },
  "settled": {
-  "through_gw": 14,
+  "through_gw": 15,
   "projected": "season pot projected, not banked"
  },
  "checks": {
@@ -10501,59 +10515,60 @@
   "gameweeks_present": 38
  },
  "summary": {
-  "gw": 14,
+  "gw": 15,
   "month": "DEC",
-  "settled_on": "2026-12-06",
-  "title": "SuperF \u00b7 GW14 settled \u00b7 Sun 6 Dec",
-  "headline": "Sam takes GW14",
+  "settled_on": "2026-12-14",
+  "title": "SuperF \u00b7 GW15 settled \u00b7 Mon 14 Dec",
+  "headline": "Way Shoon takes GW15",
   "monthly_settled": false,
   "blocks": [
    {
-    "heading": "GW14",
+    "heading": "GW15",
     "lines": [
-     "Sam takes GW14 on 54 pts and is owed RM74.",
-     "Soon Lee is second on 50 and is owed RM26.",
-     "The other 10 managers owe RM10 each. Pot RM120."
+     "Way Shoon takes GW15 on 75 pts and is owed RM74.",
+     "Chris is second on 69 and is owed RM26.",
+     "The other 10 managers owe RM10 each. Pot RM120.",
+     "Confirmed bonus moved this one: Wei Chen led at full time, Way Shoon took it."
     ]
    },
    {
     "heading": "Every score",
     "lines": [
-     "1. Sam \u2014 54 pts (+RM74)",
-     "2. Soon Lee \u2014 50 pts (+RM26)",
-     "3. Jack \u2014 50 pts (\u2212RM10)",
-     "4. Wei Hun \u2014 48 pts (\u2212RM10)",
-     "5. Noel \u2014 45 pts (\u2212RM10)",
-     "6. Zahir \u2014 45 pts (\u2212RM10)",
-     "7. Calvin \u2014 44 pts (\u2212RM10)",
-     "8. Tian Pin \u2014 40 pts (\u2212RM10)",
-     "9. Way Shoon \u2014 40 pts (\u2212RM10)",
-     "10. Wei Chen \u2014 39 pts (\u2212RM10)",
-     "11. Chris \u2014 37 pts (\u2212RM10)",
-     "12. Boon \u2014 33 pts (\u2212RM10)"
+     "1. Way Shoon \u2014 75 pts (+RM74)",
+     "2. Chris \u2014 69 pts (+RM26) [freehit]",
+     "3. Sam \u2014 69 pts (\u2212RM10)",
+     "4. Wei Chen \u2014 68 pts (\u2212RM10)",
+     "5. Jack \u2014 63 pts (\u2212RM10)",
+     "6. Tian Pin \u2014 62 pts (\u2212RM10)",
+     "7. Calvin \u2014 60 pts (\u2212RM10)",
+     "8. Zahir \u2014 59 pts (\u2212RM10)",
+     "9. Boon \u2014 56 pts (\u2212RM10)",
+     "10. Noel \u2014 55 pts (\u2212RM10) [bboost]",
+     "11. Wei Hun \u2014 49 pts (\u2212RM10) [freehit]",
+     "12. Soon Lee \u2014 46 pts (\u2212RM10)"
     ]
    },
    {
     "heading": "December \u2014 running",
     "lines": [
-     "December is 2 of 6 gameweeks in \u2014 RM360 in the pot, 4 gameweeks left.",
-     "1. Sam \u2014 109 pts",
-     "2. Soon Lee \u2014 107 pts",
-     "3. Wei Hun \u2014 106 pts",
+     "December is 3 of 6 gameweeks in \u2014 RM360 in the pot, 3 gameweeks left.",
+     "1. Sam \u2014 178 pts",
+     "2. Jack \u2014 168 pts",
+     "3. Tian Pin \u2014 162 pts",
      "Sam would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final."
     ]
    },
    {
     "heading": "Season so far",
     "lines": [
-     "1. Jack \u2014 855 pts",
-     "2. Sam \u2014 851 pts (4 behind)",
-     "3. Soon Lee \u2014 849 pts (6 behind)",
-     "Jack leads by 4 after 14 gameweeks."
+     "1. Sam \u2014 920 pts",
+     "2. Jack \u2014 918 pts (2 behind)",
+     "3. Soon Lee \u2014 895 pts (25 behind)",
+     "Sam leads by 2 after 15 gameweeks."
     ]
    }
   ],
   "footer": "GW16 deadline: Sat 19 Dec, 19:00 MYT.",
-  "text": "SuperF \u00b7 GW14 settled \u00b7 Sun 6 Dec\n\nGW14\nSam takes GW14 on 54 pts and is owed RM74.\nSoon Lee is second on 50 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\n\nEVERY SCORE\n1. Sam \u2014 54 pts (+RM74)\n2. Soon Lee \u2014 50 pts (+RM26)\n3. Jack \u2014 50 pts (\u2212RM10)\n4. Wei Hun \u2014 48 pts (\u2212RM10)\n5. Noel \u2014 45 pts (\u2212RM10)\n6. Zahir \u2014 45 pts (\u2212RM10)\n7. Calvin \u2014 44 pts (\u2212RM10)\n8. Tian Pin \u2014 40 pts (\u2212RM10)\n9. Way Shoon \u2014 40 pts (\u2212RM10)\n10. Wei Chen \u2014 39 pts (\u2212RM10)\n11. Chris \u2014 37 pts (\u2212RM10)\n12. Boon \u2014 33 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 2 of 6 gameweeks in \u2014 RM360 in the pot, 4 gameweeks left.\n1. Sam \u2014 109 pts\n2. Soon Lee \u2014 107 pts\n3. Wei Hun \u2014 106 pts\nSam would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Jack \u2014 855 pts\n2. Sam \u2014 851 pts (4 behind)\n3. Soon Lee \u2014 849 pts (6 behind)\nJack leads by 4 after 14 gameweeks.\n\nGW16 deadline: Sat 19 Dec, 19:00 MYT.\n"
+  "text": "SuperF \u00b7 GW15 settled \u00b7 Mon 14 Dec\n\nGW15\nWay Shoon takes GW15 on 75 pts and is owed RM74.\nChris is second on 69 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\nConfirmed bonus moved this one: Wei Chen led at full time, Way Shoon took it.\n\nEVERY SCORE\n1. Way Shoon \u2014 75 pts (+RM74)\n2. Chris \u2014 69 pts (+RM26) [freehit]\n3. Sam \u2014 69 pts (\u2212RM10)\n4. Wei Chen \u2014 68 pts (\u2212RM10)\n5. Jack \u2014 63 pts (\u2212RM10)\n6. Tian Pin \u2014 62 pts (\u2212RM10)\n7. Calvin \u2014 60 pts (\u2212RM10)\n8. Zahir \u2014 59 pts (\u2212RM10)\n9. Boon \u2014 56 pts (\u2212RM10)\n10. Noel \u2014 55 pts (\u2212RM10) [bboost]\n11. Wei Hun \u2014 49 pts (\u2212RM10) [freehit]\n12. Soon Lee \u2014 46 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 3 of 6 gameweeks in \u2014 RM360 in the pot, 3 gameweeks left.\n1. Sam \u2014 178 pts\n2. Jack \u2014 168 pts\n3. Tian Pin \u2014 162 pts\nSam would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Sam \u2014 920 pts\n2. Jack \u2014 918 pts (2 behind)\n3. Soon Lee \u2014 895 pts (25 behind)\nSam leads by 2 after 15 gameweeks.\n\nGW16 deadline: Sat 19 Dec, 19:00 MYT.\n"
  }
 }

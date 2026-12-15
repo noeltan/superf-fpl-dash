@@ -202,7 +202,14 @@
   },
   "reasoning": "No model call this week, so this is the projection ranking as it stands: Noel Tan ahead of Wei Hun Wong. Confidence is low by default when nothing has looked at the fixtures."
  },
- "result": null,
+ "result": {
+  "actual_first": "wayshoonlim",
+  "actual_second": "chris",
+  "exact_hit": false,
+  "podium_hit": false,
+  "pair_hit": false,
+  "mean_rank_error": 9.0
+ },
  "record": {
   "played": 0,
   "exact": 0,
