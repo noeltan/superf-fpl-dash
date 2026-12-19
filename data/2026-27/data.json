@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:47:14Z",
+ "generated_at": "2026-12-19T20:57:38Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8,9 +8,9 @@
  },
  "current": {
   "season": "2026/27",
-  "gameweek": 15,
-  "next_gw": 16,
-  "state": "locked"
+  "gameweek": 16,
+  "next_gw": 17,
+  "state": "live"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -2740,11 +2740,11 @@
     "ko": "2026-12-19T12:30:00Z",
     "dh": 3,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 4,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 153
    },
    {
@@ -2753,11 +2753,11 @@
     "ko": "2026-12-19T15:00:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 152
    },
    {
@@ -2766,11 +2766,11 @@
     "ko": "2026-12-19T15:00:00Z",
     "dh": 2,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 3,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 156
    },
    {
@@ -2779,11 +2779,11 @@
     "ko": "2026-12-19T15:00:00Z",
     "dh": 3,
     "da": 5,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 158
    },
    {
@@ -2792,11 +2792,11 @@
     "ko": "2026-12-19T17:30:00Z",
     "dh": 3,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 157
    },
    {
@@ -5793,24 +5793,43 @@
   {
    "pos": 2,
    "team": 15,
-   "p": 15,
-   "w": 8,
+   "p": 16,
+   "w": 9,
    "d": 4,
    "l": 3,
-   "gf": 30,
-   "ga": 20,
-   "gd": 10,
-   "pts": 28,
+   "gf": 32,
+   "ga": 21,
+   "gd": 11,
+   "pts": 31,
    "form": [
-    "D",
     "D",
     "W",
     "D",
-    "D"
+    "D",
+    "W"
    ]
   },
   {
    "pos": 3,
+   "team": 14,
+   "p": 16,
+   "w": 8,
+   "d": 5,
+   "l": 3,
+   "gf": 23,
+   "ga": 16,
+   "gd": 7,
+   "pts": 29,
+   "form": [
+    "D",
+    "W",
+    "L",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "pos": 4,
    "team": 5,
    "p": 15,
    "w": 8,
@@ -5829,83 +5848,83 @@
    ]
   },
   {
-   "pos": 4,
-   "team": 14,
-   "p": 15,
+   "pos": 5,
+   "team": 13,
+   "p": 16,
    "w": 7,
-   "d": 5,
+   "d": 6,
    "l": 3,
-   "gf": 21,
-   "ga": 15,
-   "gd": 6,
-   "pts": 26,
+   "gf": 22,
+   "ga": 12,
+   "gd": 10,
+   "pts": 27,
    "form": [
-    "W",
-    "D",
     "W",
     "L",
-    "D"
-   ]
-  },
-  {
-   "pos": 5,
-   "team": 4,
-   "p": 15,
-   "w": 6,
-   "d": 7,
-   "l": 2,
-   "gf": 28,
-   "ga": 13,
-   "gd": 15,
-   "pts": 25,
-   "form": [
     "W",
-    "W",
-    "D",
     "D",
     "W"
    ]
   },
   {
    "pos": 6,
-   "team": 11,
-   "p": 15,
+   "team": 4,
+   "p": 16,
    "w": 6,
-   "d": 6,
+   "d": 7,
    "l": 3,
-   "gf": 21,
-   "ga": 14,
-   "gd": 7,
-   "pts": 24,
+   "gf": 29,
+   "ga": 17,
+   "gd": 12,
+   "pts": 25,
    "form": [
     "W",
-    "W",
+    "D",
     "D",
     "W",
-    "W"
+    "L"
    ]
   },
   {
    "pos": 7,
-   "team": 13,
-   "p": 15,
-   "w": 6,
-   "d": 6,
-   "l": 3,
-   "gf": 19,
-   "ga": 12,
-   "gd": 7,
-   "pts": 24,
+   "team": 17,
+   "p": 16,
+   "w": 7,
+   "d": 4,
+   "l": 5,
+   "gf": 25,
+   "ga": 21,
+   "gd": 4,
+   "pts": 25,
    "form": [
     "W",
     "W",
     "L",
     "W",
-    "D"
+    "W"
    ]
   },
   {
    "pos": 8,
+   "team": 11,
+   "p": 16,
+   "w": 6,
+   "d": 6,
+   "l": 4,
+   "gf": 22,
+   "ga": 16,
+   "gd": 6,
+   "pts": 24,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "pos": 9,
    "team": 6,
    "p": 15,
    "w": 7,
@@ -5924,7 +5943,26 @@
    ]
   },
   {
-   "pos": 9,
+   "pos": 10,
+   "team": 3,
+   "p": 16,
+   "w": 6,
+   "d": 5,
+   "l": 5,
+   "gf": 22,
+   "ga": 22,
+   "gd": 0,
+   "pts": 23,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 11,
    "team": 2,
    "p": 15,
    "w": 5,
@@ -5943,59 +5981,21 @@
    ]
   },
   {
-   "pos": 10,
-   "team": 17,
-   "p": 15,
-   "w": 6,
-   "d": 4,
-   "l": 5,
-   "gf": 21,
-   "ga": 20,
-   "gd": 1,
-   "pts": 22,
-   "form": [
-    "D",
-    "W",
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "pos": 11,
-   "team": 3,
-   "p": 15,
-   "w": 6,
-   "d": 4,
-   "l": 5,
-   "gf": 21,
-   "ga": 21,
-   "gd": 0,
-   "pts": 22,
-   "form": [
-    "W",
-    "W",
-    "D",
-    "L",
-    "L"
-   ]
-  },
-  {
    "pos": 12,
    "team": 19,
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 5,
-   "l": 5,
-   "gf": 16,
-   "ga": 15,
-   "gd": 1,
+   "l": 6,
+   "gf": 17,
+   "ga": 17,
+   "gd": 0,
    "pts": 20,
    "form": [
     "W",
-    "W",
     "D",
     "D",
+    "L",
     "L"
    ]
   },
@@ -6020,6 +6020,25 @@
   },
   {
    "pos": 14,
+   "team": 7,
+   "p": 16,
+   "w": 5,
+   "d": 1,
+   "l": 10,
+   "gf": 17,
+   "ga": 34,
+   "gd": -17,
+   "pts": 16,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 15,
    "team": 18,
    "p": 15,
    "w": 3,
@@ -6038,40 +6057,21 @@
    ]
   },
   {
-   "pos": 15,
-   "team": 7,
-   "p": 15,
-   "w": 5,
-   "d": 0,
-   "l": 10,
-   "gf": 16,
-   "ga": 33,
-   "gd": -17,
-   "pts": 15,
-   "form": [
-    "W",
-    "L",
-    "W",
-    "L",
-    "L"
-   ]
-  },
-  {
    "pos": 16,
    "team": 10,
-   "p": 15,
+   "p": 16,
    "w": 2,
    "d": 7,
-   "l": 6,
+   "l": 7,
    "gf": 15,
-   "ga": 20,
-   "gd": -5,
+   "ga": 23,
+   "gd": -8,
    "pts": 13,
    "form": [
-    "D",
     "L",
     "D",
     "D",
+    "L",
     "L"
    ]
   },
@@ -10568,7 +10568,7 @@
     ]
    }
   ],
-  "footer": "GW16 deadline: Sat 19 Dec, 19:00 MYT.",
-  "text": "SuperF \u00b7 GW15 settled \u00b7 Mon 14 Dec\n\nGW15\nWay Shoon takes GW15 on 75 pts and is owed RM74.\nChris is second on 69 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\nConfirmed bonus moved this one: Wei Chen led at full time, Way Shoon took it.\n\nEVERY SCORE\n1. Way Shoon \u2014 75 pts (+RM74)\n2. Chris \u2014 69 pts (+RM26) [freehit]\n3. Sam \u2014 69 pts (\u2212RM10)\n4. Wei Chen \u2014 68 pts (\u2212RM10)\n5. Jack \u2014 63 pts (\u2212RM10)\n6. Tian Pin \u2014 62 pts (\u2212RM10)\n7. Calvin \u2014 60 pts (\u2212RM10)\n8. Zahir \u2014 59 pts (\u2212RM10)\n9. Boon \u2014 56 pts (\u2212RM10)\n10. Noel \u2014 55 pts (\u2212RM10) [bboost]\n11. Wei Hun \u2014 49 pts (\u2212RM10) [freehit]\n12. Soon Lee \u2014 46 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 3 of 6 gameweeks in \u2014 RM360 in the pot, 3 gameweeks left.\n1. Sam \u2014 178 pts\n2. Jack \u2014 168 pts\n3. Tian Pin \u2014 162 pts\nSam would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Sam \u2014 920 pts\n2. Jack \u2014 918 pts (2 behind)\n3. Soon Lee \u2014 895 pts (25 behind)\nSam leads by 2 after 15 gameweeks.\n\nGW16 deadline: Sat 19 Dec, 19:00 MYT.\n"
+  "footer": "GW17 deadline: Sat 26 Dec, 19:00 MYT.",
+  "text": "SuperF \u00b7 GW15 settled \u00b7 Mon 14 Dec\n\nGW15\nWay Shoon takes GW15 on 75 pts and is owed RM74.\nChris is second on 69 and is owed RM26.\nThe other 10 managers owe RM10 each. Pot RM120.\nConfirmed bonus moved this one: Wei Chen led at full time, Way Shoon took it.\n\nEVERY SCORE\n1. Way Shoon \u2014 75 pts (+RM74)\n2. Chris \u2014 69 pts (+RM26) [freehit]\n3. Sam \u2014 69 pts (\u2212RM10)\n4. Wei Chen \u2014 68 pts (\u2212RM10)\n5. Jack \u2014 63 pts (\u2212RM10)\n6. Tian Pin \u2014 62 pts (\u2212RM10)\n7. Calvin \u2014 60 pts (\u2212RM10)\n8. Zahir \u2014 59 pts (\u2212RM10)\n9. Boon \u2014 56 pts (\u2212RM10)\n10. Noel \u2014 55 pts (\u2212RM10) [bboost]\n11. Wei Hun \u2014 49 pts (\u2212RM10) [freehit]\n12. Soon Lee \u2014 46 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 3 of 6 gameweeks in \u2014 RM360 in the pot, 3 gameweeks left.\n1. Sam \u2014 178 pts\n2. Jack \u2014 168 pts\n3. Tian Pin \u2014 162 pts\nSam would take RM222 if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Sam \u2014 920 pts\n2. Jack \u2014 918 pts (2 behind)\n3. Soon Lee \u2014 895 pts (25 behind)\nSam leads by 2 after 15 gameweeks.\n\nGW17 deadline: Sat 26 Dec, 19:00 MYT.\n"
  }
 }
