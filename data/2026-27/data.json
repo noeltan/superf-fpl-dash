@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:24:15Z",
+ "generated_at": "2026-12-19T11:47:14Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -10,7 +10,7 @@
   "season": "2026/27",
   "gameweek": 15,
   "next_gw": 16,
-  "state": "final"
+  "state": "locked"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
