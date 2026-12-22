@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:48:34Z",
+ "generated_at": "2026-12-22T03:06:14Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -10,7 +10,7 @@
   "season": "2026/27",
   "gameweek": 16,
   "next_gw": 17,
-  "state": "live"
+  "state": "provisional"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -2857,11 +2857,11 @@
     "ko": "2026-12-21T20:00:00Z",
     "dh": 3,
     "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 155
    }
   ],
@@ -5887,6 +5887,25 @@
   },
   {
    "pos": 7,
+   "team": 2,
+   "p": 16,
+   "w": 6,
+   "d": 7,
+   "l": 3,
+   "gf": 29,
+   "ga": 23,
+   "gd": 6,
+   "pts": 25,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "pos": 8,
    "team": 17,
    "p": 16,
    "w": 7,
@@ -5905,7 +5924,7 @@
    ]
   },
   {
-   "pos": 8,
+   "pos": 9,
    "team": 11,
    "p": 16,
    "w": 6,
@@ -5924,26 +5943,26 @@
    ]
   },
   {
-   "pos": 9,
+   "pos": 10,
    "team": 6,
-   "p": 15,
+   "p": 16,
    "w": 7,
    "d": 2,
-   "l": 6,
+   "l": 7,
    "gf": 30,
-   "ga": 27,
-   "gd": 3,
+   "ga": 29,
+   "gd": 1,
    "pts": 23,
    "form": [
     "L",
-    "L",
     "W",
     "W",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
-   "pos": 10,
+   "pos": 11,
    "team": 3,
    "p": 16,
    "w": 6,
@@ -5959,25 +5978,6 @@
     "L",
     "L",
     "D"
-   ]
-  },
-  {
-   "pos": 11,
-   "team": 2,
-   "p": 15,
-   "w": 5,
-   "d": 7,
-   "l": 3,
-   "gf": 27,
-   "ga": 23,
-   "gd": 4,
-   "pts": 22,
-   "form": [
-    "D",
-    "D",
-    "W",
-    "D",
-    "W"
    ]
   },
   {
@@ -7876,7 +7876,211 @@
    }
   }
  ],
- "provisional": null,
+ "provisional": {
+  "gw": 16,
+  "observed_at": "2026-12-22T03:06:14Z",
+  "leader": "soonlee",
+  "runner_up": "tianpin",
+  "margin": 7,
+  "pot": 120,
+  "net": [
+   74,
+   26
+  ],
+  "scores": {
+   "boonsiang": {
+    "points": 50,
+    "hits": 0,
+    "chip": null
+   },
+   "calvinfoo": {
+    "points": 64,
+    "hits": 0,
+    "chip": null
+   },
+   "chris": {
+    "points": 59,
+    "hits": 0,
+    "chip": null
+   },
+   "jack": {
+    "points": 80,
+    "hits": 0,
+    "chip": null
+   },
+   "noel": {
+    "points": 86,
+    "hits": 0,
+    "chip": "3xc"
+   },
+   "sam": {
+    "points": 83,
+    "hits": 0,
+    "chip": null
+   },
+   "shaikzahir": {
+    "points": 97,
+    "hits": 0,
+    "chip": null
+   },
+   "soonlee": {
+    "points": 113,
+    "hits": 0,
+    "chip": "3xc"
+   },
+   "tianpin": {
+    "points": 106,
+    "hits": 0,
+    "chip": "3xc"
+   },
+   "wayshoonlim": {
+    "points": 67,
+    "hits": 0,
+    "chip": null
+   },
+   "weichenlim": {
+    "points": 65,
+    "hits": 0,
+    "chip": "bboost"
+   },
+   "weihun": {
+    "points": 98,
+    "hits": 0,
+    "chip": null
+   }
+  },
+  "order": [
+   "soonlee",
+   "tianpin",
+   "weihun",
+   "shaikzahir",
+   "noel",
+   "sam",
+   "jack",
+   "wayshoonlim",
+   "weichenlim",
+   "calvinfoo",
+   "chris",
+   "boonsiang"
+  ],
+  "month": {
+   "month": "DEC",
+   "gameweeks": 6,
+   "played": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "remaining": 2,
+   "stake": 30,
+   "pot": 360,
+   "net": [
+    222,
+    78
+   ],
+   "totals": {
+    "boonsiang": 180,
+    "calvinfoo": 206,
+    "chris": 208,
+    "jack": 248,
+    "noel": 233,
+    "sam": 261,
+    "shaikzahir": 245,
+    "soonlee": 266,
+    "tianpin": 268,
+    "wayshoonlim": 224,
+    "weichenlim": 221,
+    "weihun": 253
+   },
+   "order": [
+    "tianpin",
+    "soonlee",
+    "sam",
+    "weihun",
+    "jack",
+    "shaikzahir",
+    "noel",
+    "wayshoonlim",
+    "weichenlim",
+    "chris",
+    "calvinfoo",
+    "boonsiang"
+   ]
+  },
+  "season": {
+   "round": {
+    "boonsiang": 50,
+    "calvinfoo": 64,
+    "chris": 59,
+    "jack": 80,
+    "noel": 86,
+    "sam": 83,
+    "shaikzahir": 97,
+    "soonlee": 113,
+    "tianpin": 106,
+    "wayshoonlim": 67,
+    "weichenlim": 65,
+    "weihun": 98
+   },
+   "totals": {
+    "boonsiang": 820,
+    "calvinfoo": 873,
+    "chris": 902,
+    "jack": 998,
+    "noel": 921,
+    "sam": 1003,
+    "shaikzahir": 941,
+    "soonlee": 1008,
+    "tianpin": 934,
+    "wayshoonlim": 917,
+    "weichenlim": 903,
+    "weihun": 971
+   },
+   "order": [
+    "soonlee",
+    "sam",
+    "jack",
+    "weihun",
+    "shaikzahir",
+    "tianpin",
+    "noel",
+    "wayshoonlim",
+    "weichenlim",
+    "chris",
+    "calvinfoo",
+    "boonsiang"
+   ],
+   "behind": {
+    "boonsiang": 188,
+    "calvinfoo": 135,
+    "chris": 106,
+    "jack": 10,
+    "noel": 87,
+    "sam": 5,
+    "shaikzahir": 67,
+    "soonlee": 0,
+    "tianpin": 74,
+    "wayshoonlim": 91,
+    "weichenlim": 105,
+    "weihun": 37
+   },
+   "rank_prev": {
+    "sam": 1,
+    "jack": 2,
+    "soonlee": 3,
+    "weihun": 4,
+    "wayshoonlim": 5,
+    "shaikzahir": 6,
+    "chris": 7,
+    "weichenlim": 8,
+    "noel": 9,
+    "tianpin": 10,
+    "calvinfoo": 11,
+    "boonsiang": 12
+   }
+  }
+ },
  "months": [
   {
    "month": "AUG",
