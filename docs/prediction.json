@@ -201,7 +201,14 @@
   },
   "reasoning": "Soon Lee's lead is mostly banked \u2014 76.0 of his 101.7 is already in the book \u2014 and that is the kind of lead you back. He still has Gibbs-White, De Cuyper, Gro\u00df, Verbruggen and Calafiori to come, so the floor is high. Second is genuinely open: Tian Pin (88.3) has only three players left but tripled Gro\u00df at home to Ipswich, which is either the week's biggest multiplier or nothing. Shaik Zahir sits on 65.0 banked with four Brighton-heavy players still to play and is the obvious beneficiary if Gro\u00df flops. Wei Chen Lim's bench boost gives him nine left, but 19.0 banked is too far back. Structural warning: almost everyone is leaning on the same Brighton match."
  },
- "result": null,
+ "result": {
+  "actual_first": "soonlee",
+  "actual_second": "tianpin",
+  "exact_hit": true,
+  "podium_hit": true,
+  "pair_hit": true,
+  "mean_rank_error": 0.0
+ },
  "record": {
   "played": 0,
   "exact": 0,
