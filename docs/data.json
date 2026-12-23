@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:48:11Z",
+ "generated_at": "2026-12-23T13:29:45Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -550,22 +550,22 @@
   },
   {
    "gw": 24,
-   "deadline": "2027-02-06T13:30:00Z",
+   "deadline": "2027-02-05T18:30:00Z",
    "month": "FEB"
   },
   {
    "gw": 25,
-   "deadline": "2027-02-10T18:30:00Z",
+   "deadline": "2027-02-09T18:00:00Z",
    "month": "FEB"
   },
   {
    "gw": 26,
-   "deadline": "2027-02-20T13:30:00Z",
+   "deadline": "2027-02-20T11:00:00Z",
    "month": "FEB"
   },
   {
    "gw": 27,
-   "deadline": "2027-02-27T13:30:00Z",
+   "deadline": "2027-02-26T18:30:00Z",
    "month": "FEB"
   },
   {
@@ -646,8 +646,8 @@
   {
    "after_gw": 25,
    "next_gw": 26,
-   "days": 9,
-   "resumes": "2027-02-20T13:30:00Z"
+   "days": 10,
+   "resumes": "2027-02-20T11:00:00Z"
   },
   {
    "after_gw": 28,
@@ -3791,17 +3791,30 @@
   ],
   "24": [
    {
-    "h": 1,
-    "a": 14,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 4,
-    "da": 5,
+    "h": 13,
+    "a": 3,
+    "ko": "2027-02-05T20:00:00Z",
+    "dh": 3,
+    "da": 4,
     "hs": null,
     "as": null,
     "started": false,
     "finished": false,
     "finished_provisional": false,
-    "id": 231
+    "id": 237
+   },
+   {
+    "h": 12,
+    "a": 19,
+    "ko": "2027-02-06T12:30:00Z",
+    "dh": 3,
+    "da": 2,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 236
    },
    {
     "h": 5,
@@ -3830,71 +3843,6 @@
     "id": 233
    },
    {
-    "h": 9,
-    "a": 17,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 3,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 234
-   },
-   {
-    "h": 10,
-    "a": 15,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 4,
-    "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 235
-   },
-   {
-    "h": 12,
-    "a": 19,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 3,
-    "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 236
-   },
-   {
-    "h": 13,
-    "a": 3,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 3,
-    "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 237
-   },
-   {
-    "h": 16,
-    "a": 6,
-    "ko": "2027-02-06T15:00:00Z",
-    "dh": 3,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 238
-   },
-   {
     "h": 18,
     "a": 4,
     "ko": "2027-02-06T15:00:00Z",
@@ -3919,13 +3867,65 @@
     "finished": false,
     "finished_provisional": false,
     "id": 240
+   },
+   {
+    "h": 16,
+    "a": 6,
+    "ko": "2027-02-06T17:30:00Z",
+    "dh": 3,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 238
+   },
+   {
+    "h": 9,
+    "a": 17,
+    "ko": "2027-02-07T14:00:00Z",
+    "dh": 3,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 234
+   },
+   {
+    "h": 10,
+    "a": 15,
+    "ko": "2027-02-07T14:00:00Z",
+    "dh": 4,
+    "da": 2,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 235
+   },
+   {
+    "h": 1,
+    "a": 14,
+    "ko": "2027-02-07T16:30:00Z",
+    "dh": 4,
+    "da": 5,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 231
    }
   ],
   "25": [
    {
     "h": 2,
     "a": 3,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-09T19:30:00Z",
     "dh": 3,
     "da": 3,
     "hs": null,
@@ -3936,22 +3936,9 @@
     "id": 241
    },
    {
-    "h": 7,
-    "a": 14,
-    "ko": "2027-02-10T20:00:00Z",
-    "dh": 4,
-    "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 242
-   },
-   {
     "h": 8,
     "a": 4,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-09T19:30:00Z",
     "dh": 3,
     "da": 2,
     "hs": null,
@@ -3962,9 +3949,48 @@
     "id": 243
    },
    {
+    "h": 11,
+    "a": 20,
+    "ko": "2027-02-09T19:30:00Z",
+    "dh": 2,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 246
+   },
+   {
+    "h": 16,
+    "a": 5,
+    "ko": "2027-02-09T20:15:00Z",
+    "dh": 4,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 248
+   },
+   {
+    "h": 7,
+    "a": 14,
+    "ko": "2027-02-10T19:30:00Z",
+    "dh": 4,
+    "da": 2,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 242
+   },
+   {
     "h": 9,
     "a": 13,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-10T19:30:00Z",
     "dh": 3,
     "da": 3,
     "hs": null,
@@ -3977,7 +4003,7 @@
    {
     "h": 10,
     "a": 18,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-10T19:30:00Z",
     "dh": 2,
     "da": 2,
     "hs": null,
@@ -3988,48 +4014,9 @@
     "id": 245
    },
    {
-    "h": 11,
-    "a": 20,
-    "ko": "2027-02-10T20:00:00Z",
-    "dh": 2,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 246
-   },
-   {
-    "h": 12,
-    "a": 1,
-    "ko": "2027-02-10T20:00:00Z",
-    "dh": 4,
-    "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 247
-   },
-   {
-    "h": 16,
-    "a": 5,
-    "ko": "2027-02-10T20:00:00Z",
-    "dh": 4,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 248
-   },
-   {
     "h": 17,
     "a": 6,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-10T19:30:00Z",
     "dh": 3,
     "da": 3,
     "hs": null,
@@ -4042,7 +4029,7 @@
    {
     "h": 19,
     "a": 15,
-    "ko": "2027-02-10T20:00:00Z",
+    "ko": "2027-02-10T20:15:00Z",
     "dh": 4,
     "da": 3,
     "hs": null,
@@ -4051,13 +4038,26 @@
     "finished": false,
     "finished_provisional": false,
     "id": 250
+   },
+   {
+    "h": 12,
+    "a": 1,
+    "ko": "2027-02-11T20:00:00Z",
+    "dh": 4,
+    "da": 2,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 247
    }
   ],
   "26": [
    {
     "h": 1,
     "a": 10,
-    "ko": "2027-02-20T15:00:00Z",
+    "ko": "2027-02-20T12:30:00Z",
     "dh": 2,
     "da": 5,
     "hs": null,
@@ -4094,19 +4094,6 @@
     "id": 253
    },
    {
-    "h": 5,
-    "a": 19,
-    "ko": "2027-02-20T15:00:00Z",
-    "dh": 3,
-    "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 254
-   },
-   {
     "h": 6,
     "a": 12,
     "ko": "2027-02-20T15:00:00Z",
@@ -4133,45 +4120,6 @@
     "id": 256
    },
    {
-    "h": 14,
-    "a": 11,
-    "ko": "2027-02-20T15:00:00Z",
-    "dh": 3,
-    "da": 4,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 257
-   },
-   {
-    "h": 15,
-    "a": 17,
-    "ko": "2027-02-20T15:00:00Z",
-    "dh": 3,
-    "da": 5,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 258
-   },
-   {
-    "h": 18,
-    "a": 16,
-    "ko": "2027-02-20T15:00:00Z",
-    "dh": 2,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 259
-   },
-   {
     "h": 20,
     "a": 9,
     "ko": "2027-02-20T15:00:00Z",
@@ -4183,21 +4131,86 @@
     "finished": false,
     "finished_provisional": false,
     "id": 260
-   }
-  ],
-  "27": [
+   },
    {
-    "h": 2,
-    "a": 6,
-    "ko": "2027-02-27T15:00:00Z",
+    "h": 15,
+    "a": 17,
+    "ko": "2027-02-20T17:30:00Z",
     "dh": 3,
+    "da": 5,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 258
+   },
+   {
+    "h": 14,
+    "a": 11,
+    "ko": "2027-02-21T14:00:00Z",
+    "dh": 3,
+    "da": 4,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 257
+   },
+   {
+    "h": 18,
+    "a": 16,
+    "ko": "2027-02-21T16:30:00Z",
+    "dh": 2,
     "da": 3,
     "hs": null,
     "as": null,
     "started": false,
     "finished": false,
     "finished_provisional": false,
-    "id": 261
+    "id": 259
+   },
+   {
+    "h": 5,
+    "a": 19,
+    "ko": "2027-02-22T20:00:00Z",
+    "dh": 3,
+    "da": 4,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 254
+   }
+  ],
+  "27": [
+   {
+    "h": 10,
+    "a": 13,
+    "ko": "2027-02-26T20:00:00Z",
+    "dh": 3,
+    "da": 2,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 265
+   },
+   {
+    "h": 11,
+    "a": 15,
+    "ko": "2027-02-27T12:30:00Z",
+    "dh": 4,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 266
    },
    {
     "h": 7,
@@ -4239,32 +4252,6 @@
     "id": 264
    },
    {
-    "h": 10,
-    "a": 13,
-    "ko": "2027-02-27T15:00:00Z",
-    "dh": 3,
-    "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 265
-   },
-   {
-    "h": 11,
-    "a": 15,
-    "ko": "2027-02-27T15:00:00Z",
-    "dh": 4,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 266
-   },
-   {
     "h": 12,
     "a": 5,
     "ko": "2027-02-27T15:00:00Z",
@@ -4276,19 +4263,6 @@
     "finished": false,
     "finished_provisional": false,
     "id": 267
-   },
-   {
-    "h": 16,
-    "a": 1,
-    "ko": "2027-02-27T15:00:00Z",
-    "dh": 4,
-    "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
-    "finished": false,
-    "finished_provisional": false,
-    "id": 268
    },
    {
     "h": 17,
@@ -4306,7 +4280,7 @@
    {
     "h": 19,
     "a": 14,
-    "ko": "2027-02-27T15:00:00Z",
+    "ko": "2027-02-27T17:30:00Z",
     "dh": 4,
     "da": 3,
     "hs": null,
@@ -4315,6 +4289,32 @@
     "finished": false,
     "finished_provisional": false,
     "id": 270
+   },
+   {
+    "h": 2,
+    "a": 6,
+    "ko": "2027-02-28T14:00:00Z",
+    "dh": 3,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 261
+   },
+   {
+    "h": 16,
+    "a": 1,
+    "ko": "2027-02-28T16:30:00Z",
+    "dh": 4,
+    "da": 3,
+    "hs": null,
+    "as": null,
+    "started": false,
+    "finished": false,
+    "finished_provisional": false,
+    "id": 268
    }
   ],
   "28": [
