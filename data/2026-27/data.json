@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:46:20Z",
+ "generated_at": "2026-12-26T21:30:36Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -2872,11 +2872,11 @@
     "ko": "2026-12-26T12:30:00Z",
     "dh": 3,
     "da": 3,
-    "hs": 0,
+    "hs": 2,
     "as": 0,
     "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 161
    },
    {
@@ -2885,11 +2885,11 @@
     "ko": "2026-12-26T15:00:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 164
    },
    {
@@ -2898,11 +2898,11 @@
     "ko": "2026-12-26T15:00:00Z",
     "dh": 4,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 4,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 165
    },
    {
@@ -2911,11 +2911,11 @@
     "ko": "2026-12-26T15:00:00Z",
     "dh": 3,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 167
    },
    {
@@ -2924,11 +2924,11 @@
     "ko": "2026-12-26T15:00:00Z",
     "dh": 3,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 170
    },
    {
@@ -2937,11 +2937,11 @@
     "ko": "2026-12-26T17:30:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 166
    },
    {
@@ -2950,9 +2950,9 @@
     "ko": "2026-12-26T20:00:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 2,
+    "started": true,
     "finished": false,
     "finished_provisional": false,
     "id": 169
@@ -5792,6 +5792,25 @@
   },
   {
    "pos": 2,
+   "team": 5,
+   "p": 17,
+   "w": 10,
+   "d": 3,
+   "l": 4,
+   "gf": 36,
+   "ga": 11,
+   "gd": 25,
+   "pts": 33,
+   "form": [
+    "D",
+    "D",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "pos": 3,
    "team": 15,
    "p": 16,
    "w": 9,
@@ -5810,76 +5829,57 @@
    ]
   },
   {
-   "pos": 3,
-   "team": 5,
-   "p": 16,
-   "w": 9,
-   "d": 3,
-   "l": 4,
-   "gf": 32,
-   "ga": 11,
-   "gd": 21,
-   "pts": 30,
-   "form": [
-    "L",
-    "D",
-    "D",
-    "W",
-    "W"
-   ]
-  },
-  {
    "pos": 4,
    "team": 14,
-   "p": 16,
+   "p": 17,
    "w": 8,
-   "d": 5,
+   "d": 6,
    "l": 3,
-   "gf": 23,
-   "ga": 16,
+   "gf": 24,
+   "ga": 17,
    "gd": 7,
-   "pts": 29,
+   "pts": 30,
    "form": [
-    "D",
     "W",
     "L",
     "D",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
    "pos": 5,
-   "team": 13,
-   "p": 16,
+   "team": 2,
+   "p": 17,
    "w": 7,
-   "d": 6,
+   "d": 7,
    "l": 3,
-   "gf": 22,
-   "ga": 12,
-   "gd": 10,
-   "pts": 27,
+   "gf": 31,
+   "ga": 23,
+   "gd": 8,
+   "pts": 28,
    "form": [
     "W",
-    "L",
-    "W",
     "D",
+    "W",
+    "W",
     "W"
    ]
   },
   {
    "pos": 6,
-   "team": 4,
-   "p": 16,
-   "w": 6,
-   "d": 7,
-   "l": 3,
-   "gf": 29,
-   "ga": 17,
-   "gd": 12,
-   "pts": 25,
+   "team": 13,
+   "p": 17,
+   "w": 7,
+   "d": 6,
+   "l": 4,
+   "gf": 22,
+   "ga": 14,
+   "gd": 8,
+   "pts": 27,
    "form": [
+    "L",
     "W",
-    "D",
     "D",
     "W",
     "L"
@@ -5887,25 +5887,44 @@
   },
   {
    "pos": 7,
-   "team": 2,
-   "p": 16,
+   "team": 4,
+   "p": 17,
    "w": 6,
-   "d": 7,
+   "d": 8,
    "l": 3,
    "gf": 29,
-   "ga": 23,
+   "ga": 17,
+   "gd": 12,
+   "pts": 26,
+   "form": [
+    "D",
+    "D",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 8,
+   "team": 11,
+   "p": 17,
+   "w": 6,
+   "d": 7,
+   "l": 4,
+   "gf": 23,
+   "ga": 17,
    "gd": 6,
    "pts": 25,
    "form": [
     "D",
     "W",
-    "D",
     "W",
-    "W"
+    "L",
+    "D"
    ]
   },
   {
-   "pos": 8,
+   "pos": 9,
    "team": 17,
    "p": 16,
    "w": 7,
@@ -5921,25 +5940,6 @@
     "L",
     "W",
     "W"
-   ]
-  },
-  {
-   "pos": 9,
-   "team": 11,
-   "p": 16,
-   "w": 6,
-   "d": 6,
-   "l": 4,
-   "gf": 22,
-   "ga": 16,
-   "gd": 6,
-   "pts": 24,
-   "form": [
-    "W",
-    "D",
-    "W",
-    "W",
-    "L"
    ]
   },
   {
@@ -5963,39 +5963,39 @@
   },
   {
    "pos": 11,
-   "team": 3,
-   "p": 16,
+   "team": 19,
+   "p": 17,
    "w": 6,
    "d": 5,
-   "l": 5,
-   "gf": 22,
-   "ga": 22,
-   "gd": 0,
+   "l": 6,
+   "gf": 18,
+   "ga": 17,
+   "gd": 1,
    "pts": 23,
    "form": [
-    "W",
+    "D",
     "D",
     "L",
     "L",
-    "D"
+    "W"
    ]
   },
   {
    "pos": 12,
-   "team": 19,
-   "p": 16,
-   "w": 5,
+   "team": 3,
+   "p": 17,
+   "w": 6,
    "d": 5,
    "l": 6,
-   "gf": 17,
-   "ga": 17,
-   "gd": 0,
-   "pts": 20,
+   "gf": 22,
+   "ga": 23,
+   "gd": -1,
+   "pts": 23,
    "form": [
-    "W",
-    "D",
     "D",
     "L",
+    "L",
+    "D",
     "L"
    ]
   },
@@ -6021,24 +6021,43 @@
   {
    "pos": 14,
    "team": 9,
-   "p": 16,
+   "p": 17,
    "w": 4,
    "d": 6,
-   "l": 6,
+   "l": 7,
    "gf": 18,
-   "ga": 23,
-   "gd": -5,
+   "ga": 25,
+   "gd": -7,
    "pts": 18,
    "form": [
-    "D",
     "L",
     "D",
+    "L",
     "L",
     "L"
    ]
   },
   {
    "pos": 15,
+   "team": 20,
+   "p": 17,
+   "w": 4,
+   "d": 5,
+   "l": 8,
+   "gf": 16,
+   "ga": 25,
+   "gd": -9,
+   "pts": 17,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "pos": 16,
    "team": 7,
    "p": 16,
    "w": 5,
@@ -6057,45 +6076,45 @@
    ]
   },
   {
-   "pos": 16,
-   "team": 20,
-   "p": 16,
-   "w": 3,
-   "d": 5,
-   "l": 8,
-   "gf": 14,
-   "ga": 25,
-   "gd": -11,
-   "pts": 14,
-   "form": [
-    "L",
-    "L",
-    "W",
-    "D",
-    "D"
-   ]
-  },
-  {
    "pos": 17,
    "team": 10,
-   "p": 16,
+   "p": 17,
    "w": 2,
    "d": 7,
-   "l": 7,
+   "l": 8,
    "gf": 15,
-   "ga": 23,
-   "gd": -8,
+   "ga": 27,
+   "gd": -12,
    "pts": 13,
    "form": [
+    "D",
+    "D",
     "L",
-    "D",
-    "D",
     "L",
     "L"
    ]
   },
   {
    "pos": 18,
+   "team": 12,
+   "p": 17,
+   "w": 3,
+   "d": 4,
+   "l": 10,
+   "gf": 18,
+   "ga": 35,
+   "gd": -17,
+   "pts": 13,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 19,
    "team": 8,
    "p": 16,
    "w": 3,
@@ -6111,25 +6130,6 @@
     "D",
     "W",
     "D"
-   ]
-  },
-  {
-   "pos": 19,
-   "team": 12,
-   "p": 16,
-   "w": 3,
-   "d": 3,
-   "l": 10,
-   "gf": 18,
-   "ga": 35,
-   "gd": -17,
-   "pts": 12,
-   "form": [
-    "D",
-    "L",
-    "L",
-    "L",
-    "L"
    ]
   },
   {
