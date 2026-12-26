@@ -107,36 +107,49 @@ def _week_block(gameweek: Mapping, names: Mapping[str, str], weekly_stake) -> di
     winners = [m for m in gameweek["winners"] if m in active]
     runners_up = [m for m in gameweek["runners_up"] if m in active]
 
+    # The owed figure is net of the manager's own stake, which is why the two
+    # paid figures never add up to the pot. Say the share of the pot first, so
+    # the arithmetic is on the page: RM84 of RM120, less the RM10 stake, is RM74.
+    pot = gameweek.get("pot")
     lines: list[str] = []
     if winners:
         points = active[winners[0]]["points"]
-        won = copytext.rm(sen_to_rm(gameweek["winner_net"] or 0))
+        net = sen_to_rm(gameweek["winner_net"] or 0)
+        share = copytext.rm(net + weekly_stake)
+        won = copytext.rm(net)
+        stake = copytext.rm(weekly_stake)
         if len(winners) > 1:
             # A level-5 tie takes both paid shares between them, so there is no
             # second place to name and each winner's share is smaller than the
             # advertised one. Say the share, not the headline number.
             lines.append(
-                f"{_join([names[m] for m in winners])} tie GW{gw} on {points} pts "
-                f"and are owed {won} each — dead level after all four tiebreaks."
+                f"{_join([names[m] for m in winners])} tie GW{gw} on {points} pts: "
+                f"{share} each of the {copytext.rm(pot)} pot, so are owed {won} each "
+                f"after the {stake} stake — dead level after all four tiebreaks."
             )
         else:
             lines.append(
-                f"{names[winners[0]]} takes GW{gw} on {points} pts and is owed {won}."
+                f"{names[winners[0]]} takes GW{gw} on {points} pts: {share} of the "
+                f"{copytext.rm(pot)} pot, so is owed {won} after the {stake} stake."
             )
     if runners_up:
         points = active[runners_up[0]]["points"]
-        second = copytext.rm(sen_to_rm(gameweek["runner_up_net"] or 0))
+        net = sen_to_rm(gameweek["runner_up_net"] or 0)
         lines.append(
             f"{_join([names[m] for m in runners_up])} "
-            f"{'are' if len(runners_up) > 1 else 'is'} second on {points} and "
-            f"{'are' if len(runners_up) > 1 else 'is'} owed {second}."
+            f"{'are' if len(runners_up) > 1 else 'is'} second on {points}: "
+            f"{copytext.rm(net + weekly_stake)}{' each' if len(runners_up) > 1 else ''} "
+            f"of the pot, so {'are' if len(runners_up) > 1 else 'is'} owed "
+            f"{copytext.rm(net)}{' each' if len(runners_up) > 1 else ''} "
+            f"after the {copytext.rm(weekly_stake)} stake."
         )
 
     paid = len(winners) + len(runners_up)
-    if gameweek.get("pot"):
+    if pot:
+        makeup = f" ({field} × {copytext.rm(weekly_stake)})" if field * weekly_stake == pot else ""
         lines.append(
             f"The other {_plural(max(field - paid, 0), 'manager')} owe "
-            f"{copytext.rm(weekly_stake)} each. Pot {copytext.rm(gameweek['pot'])}."
+            f"{copytext.rm(weekly_stake)} each. Pot {copytext.rm(pot)}{makeup}."
         )
 
     tiebreak = gameweek.get("tiebreak")
@@ -215,8 +228,15 @@ def _debits_line(ledger: Mapping[str, int], pot) -> str:
     )
 
 
-def _settled_month_block(month: Mapping, names: Mapping[str, str]) -> dict:
-    """A month whose last gameweek has just gone Final — the monthly winners."""
+def _settled_month_block(
+    month: Mapping, names: Mapping[str, str], stakes: Mapping[str, float]
+) -> dict:
+    """A month whose last gameweek has just gone Final — the monthly winners.
+
+    ``stakes`` is what each manager put into this bucket, in RM — a manager who
+    joined mid-month put in less — so the share of the pot can be stated
+    alongside the net figure the book carries.
+    """
     totals = month["totals"]
     ledger = month.get("ledger") or {}
     winners = list(month.get("winners") or month["order"][:1])
@@ -225,28 +245,38 @@ def _settled_month_block(month: Mapping, names: Mapping[str, str]) -> dict:
     lines = [
         f"{label} is settled over GW{month['gameweeks'][0]}–GW{month['gameweeks'][-1]}."
     ]
+    pot = copytext.rm(month["pot"])
+
+    def terms(manager: str) -> tuple[str, str, str]:
+        net = sen_to_rm(ledger.get(manager, 0))
+        stake = stakes.get(manager, 0)
+        return copytext.rm(net + stake), copytext.rm(net), copytext.rm(stake)
+
     if winners:
         points = totals.get(winners[0], 0)
-        owed = copytext.rm(sen_to_rm(ledger.get(winners[0], 0)))
+        share, owed, stake = terms(winners[0])
         if len(winners) > 1:
             # Both paid shares split between them, so there is no second place
             # and each takes less than the headline share. Say the share.
             lines.append(
                 f"{_join([names.get(m, m) for m in winners])} tie the month on "
-                f"{points} pts and are owed {owed} each — dead level after all four tiebreaks."
+                f"{points} pts: {share} each of the {pot} pot, so are owed {owed} each "
+                f"after the {stake} stake — dead level after all four tiebreaks."
             )
         else:
             lines.append(
-                f"{names.get(winners[0], winners[0])} takes the month on {points} pts "
-                f"and is owed {owed}."
+                f"{names.get(winners[0], winners[0])} takes the month on {points} pts: "
+                f"{share} of the {pot} pot, so is owed {owed} after the {stake} stake."
             )
     if runners_up:
         points = totals.get(runners_up[0], 0)
-        owed = copytext.rm(sen_to_rm(ledger.get(runners_up[0], 0)))
+        share, owed, stake = terms(runners_up[0])
+        each = " each" if len(runners_up) > 1 else ""
+        verb = "are" if len(runners_up) > 1 else "is"
         lines.append(
-            f"{_join([names.get(m, m) for m in runners_up])} "
-            f"{'are' if len(runners_up) > 1 else 'is'} second on {points} and "
-            f"{'are' if len(runners_up) > 1 else 'is'} owed {owed}."
+            f"{_join([names.get(m, m) for m in runners_up])} {verb} second on "
+            f"{points}: {share}{each} of the pot, so {verb} owed {owed}{each} "
+            f"after the {stake} stake."
         )
     lines.append(_debits_line(ledger, month["pot"]))
     return {"heading": f"{label} — settled", "lines": lines}
@@ -278,9 +308,12 @@ def _running_month_block(
         )
     if order:
         nets = month.get("net") or []
+        net = nets[0] if nets else 0
         lines.append(
             f"{names.get(order[0], order[0])} would take "
-            f"{copytext.rm(nets[0] if nets else 0)} if it held — would, not is. "
+            f"{copytext.rm(net + month['stake'])} of the {copytext.rm(month['pot'])} pot "
+            f"(+{copytext.rm(net)} after the {copytext.rm(month['stake'])} stake) "
+            f"if it held — would, not is. "
             f"Nothing settles until GW{month['last_gw']} is final."
         )
     return {
@@ -371,7 +404,16 @@ def build(payload: Mapping) -> dict | None:
         (m for m in payload.get("months") or [] if m["gameweeks"][-1] == gw), None
     )
     if settled_month:
-        blocks.append(_settled_month_block(settled_month, names))
+        per_gw = payload["stakes"]["monthly"]["stake_per_gw"]
+        in_month = [g for g in gameweeks if g["gw"] in settled_month["gameweeks"]]
+        month_stakes = {
+            manager: per_gw * sum(
+                1 for g in in_month
+                if (g["scores"].get(manager) or {}).get("active") and g.get("pot")
+            )
+            for manager in settled_month.get("ledger") or {}
+        }
+        blocks.append(_settled_month_block(settled_month, names, month_stakes))
     else:
         bucket = next(
             (b for b in payload.get("month_buckets") or [] if gw in b["gameweeks"]), None
