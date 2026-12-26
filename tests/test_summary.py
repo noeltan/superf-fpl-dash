@@ -103,9 +103,9 @@ def test_nothing_settled_means_no_summary_at_all():
 def test_the_summary_names_the_weekly_winner_and_what_they_are_owed(summary):
     week = "\n".join(summary["blocks"][0]["lines"])
     # GW2: Soon Lee 69 takes it, Noel 68 second, at N=8 — 46 and 14.
-    assert "Soon Lee takes GW2 on 69 pts and is owed RM46." in week
-    assert "Noel is second on 68 and is owed RM14." in week
-    assert "The other 6 managers owe RM10 each. Pot RM80." in week
+    assert "Soon Lee takes GW2 on 69 pts: RM56 of the RM80 pot, so is owed RM46 after the RM10 stake." in week
+    assert "Noel is second on 68: RM24 of the pot, so is owed RM14 after the RM10 stake." in week
+    assert "The other 6 managers owe RM10 each. Pot RM80 (8 × RM10)." in week
 
 
 def test_the_summary_quotes_what_that_gameweek_paid_not_todays_rate():
@@ -148,8 +148,8 @@ def test_the_summary_quotes_what_that_gameweek_paid_not_todays_rate():
     )
     week = "\n".join(payload["summary"]["blocks"][0]["lines"])
     # GW2 ran at N=8: pot RM80, 70% = RM56, less the RM10 stake = RM46.
-    assert "is owed RM46." in week
-    assert "Pot RM80." in week
+    assert "RM56 of the RM80 pot, so is owed RM46 after the RM10 stake." in week
+    assert "Pot RM80 (8 × RM10)." in week
     # Today's advertised figure is RM53 at N=9, and must not appear.
     assert payload["stakes"]["weekly"]["net"][0] == 53
     assert "RM53" not in week
@@ -174,6 +174,8 @@ def test_the_monthly_winner_appears_only_once_the_month_is_complete():
     )
     # A running month states a standing and an "if it held", never an accrual.
     assert "would take" in running
+    # The share of the pot first, then the net: RM56 of RM80, +RM46 after the month's RM10.
+    assert "would take RM56 of the RM80 pot (+RM46 after the RM10 stake) if it held" in running
     assert "Nothing settles until GW2 is final." in running
     assert "is owed" not in running
 
@@ -182,8 +184,8 @@ def test_a_complete_month_names_the_monthly_winner_and_the_runner_up(summary):
     month = next(b for b in summary["blocks"] if b["heading"] == "August — settled")
     body = "\n".join(month["lines"])
     assert "August is settled over GW1–GW2." in body
-    assert "Soon Lee takes the month on 141 pts and is owed RM46." in body
-    assert "Jack is second on 134 and is owed RM14." in body
+    assert "Soon Lee takes the month on 141 pts: RM56 of the RM80 pot, so is owed RM46 after the RM10 stake." in body
+    assert "Jack is second on 134: RM24 of the pot, so is owed RM14 after the RM10 stake." in body
     assert summary["monthly_settled"] is True
 
 
