@@ -202,7 +202,14 @@
   },
   "reasoning": "Tian Pin leads on xP 65.6 and, crucially, the biggest banked pile of the contenders at 38.0 \u2014 points that cannot be taken back \u2014 with a bench boost still feeding fifteen players through Newcastle, Chelsea and Forest. Christopher sits at 65.4 but only 31.0 of that is banked; his 34.4 remaining leans on three Arsenal assets at Palace on Sunday night, the last kickoff of the week. That is real late-window risk, which is why both bands are medium rather than high. Calvin Foo is the live threat: boosted too, 63.0, but Gro\u00df as captain at xP 3.0 is a self-inflicted handicap. Everyone from Way Shoon down needs Haaland to fail for the owners above them."
  },
- "result": null,
+ "result": {
+  "actual_first": "weichenlim",
+  "actual_second": "chris",
+  "exact_hit": false,
+  "podium_hit": false,
+  "pair_hit": false,
+  "mean_rank_error": 2.0
+ },
  "record": {
   "played": 0,
   "exact": 0,
