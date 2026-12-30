@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:50:27Z",
+ "generated_at": "2026-12-30T13:58:03Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8,9 +8,9 @@
  },
  "current": {
   "season": "2026/27",
-  "gameweek": 17,
-  "next_gw": 18,
-  "state": "final"
+  "gameweek": 18,
+  "next_gw": 19,
+  "state": "live"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -31,16 +31,16 @@
   },
   "monthly": {
    "stake_per_gw": 5,
-   "gameweeks": 6,
-   "stake": 30,
-   "pot": 360,
+   "gameweeks": 5,
+   "stake": 25,
+   "pot": 300,
    "split": [
     0.7,
     0.3
    ],
    "net": [
-    222,
-    78
+    185,
+    65
    ]
   },
   "season": {
@@ -3004,11 +3004,11 @@
     "ko": "2026-12-29T19:30:00Z",
     "dh": 3,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 5,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 176
    },
    {
@@ -3017,11 +3017,11 @@
     "ko": "2026-12-29T19:30:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 1,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 180
    },
    {
@@ -3030,11 +3030,11 @@
     "ko": "2026-12-29T20:15:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 174
    },
    {
@@ -5793,43 +5793,62 @@
   {
    "pos": 2,
    "team": 15,
-   "p": 17,
+   "p": 18,
    "w": 10,
-   "d": 4,
+   "d": 5,
    "l": 3,
    "gf": 34,
    "ga": 22,
    "gd": 12,
-   "pts": 34,
+   "pts": 35,
    "form": [
-    "W",
     "D",
     "D",
     "W",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
    "pos": 3,
    "team": 5,
-   "p": 17,
+   "p": 18,
    "w": 10,
-   "d": 3,
+   "d": 4,
    "l": 4,
-   "gf": 36,
-   "ga": 11,
+   "gf": 37,
+   "ga": 12,
    "gd": 25,
-   "pts": 33,
+   "pts": 34,
    "form": [
     "D",
-    "D",
     "W",
     "W",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
    "pos": 4,
+   "team": 13,
+   "p": 18,
+   "w": 8,
+   "d": 6,
+   "l": 4,
+   "gf": 27,
+   "ga": 14,
+   "gd": 13,
+   "pts": 30,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "pos": 5,
    "team": 14,
    "p": 17,
    "w": 8,
@@ -5848,7 +5867,7 @@
    ]
   },
   {
-   "pos": 5,
+   "pos": 6,
    "team": 2,
    "p": 17,
    "w": 7,
@@ -5864,25 +5883,6 @@
     "W",
     "W",
     "W"
-   ]
-  },
-  {
-   "pos": 6,
-   "team": 13,
-   "p": 17,
-   "w": 7,
-   "d": 6,
-   "l": 4,
-   "gf": 22,
-   "ga": 14,
-   "gd": 8,
-   "pts": 27,
-   "form": [
-    "L",
-    "W",
-    "D",
-    "W",
-    "L"
    ]
   },
   {
@@ -5925,25 +5925,6 @@
   },
   {
    "pos": 9,
-   "team": 11,
-   "p": 17,
-   "w": 6,
-   "d": 7,
-   "l": 4,
-   "gf": 23,
-   "ga": 17,
-   "gd": 6,
-   "pts": 25,
-   "form": [
-    "D",
-    "W",
-    "W",
-    "L",
-    "D"
-   ]
-  },
-  {
-   "pos": 10,
    "team": 17,
    "p": 17,
    "w": 7,
@@ -5962,22 +5943,41 @@
    ]
   },
   {
+   "pos": 10,
+   "team": 11,
+   "p": 18,
+   "w": 6,
+   "d": 7,
+   "l": 5,
+   "gf": 23,
+   "ga": 22,
+   "gd": 1,
+   "pts": 25,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
    "pos": 11,
    "team": 19,
-   "p": 17,
+   "p": 18,
    "w": 6,
-   "d": 5,
+   "d": 6,
    "l": 6,
-   "gf": 18,
-   "ga": 17,
+   "gf": 19,
+   "ga": 18,
    "gd": 1,
-   "pts": 23,
+   "pts": 24,
    "form": [
     "D",
-    "D",
     "L",
     "L",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
@@ -6001,6 +6001,25 @@
   },
   {
    "pos": 13,
+   "team": 9,
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gf": 18,
+   "ga": 25,
+   "gd": -7,
+   "pts": 19,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "pos": 14,
    "team": 18,
    "p": 17,
    "w": 4,
@@ -6015,25 +6034,6 @@
     "D",
     "D",
     "W",
-    "L"
-   ]
-  },
-  {
-   "pos": 14,
-   "team": 9,
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gf": 18,
-   "ga": 25,
-   "gd": -7,
-   "pts": 18,
-   "form": [
-    "L",
-    "D",
-    "L",
-    "L",
     "L"
    ]
   },
@@ -8404,55 +8404,23 @@
   }
  ],
  "month_current": {
-  "month": "DEC",
-  "gameweeks": 6,
-  "opens_gw": 13,
-  "closes_gw": 18,
-  "played": [
-   13,
-   14,
-   15,
-   16,
-   17
-  ],
-  "remaining": 1,
-  "stake": 30,
-  "pot": 360,
+  "month": "JAN",
+  "gameweeks": 5,
+  "opens_gw": 19,
+  "closes_gw": 23,
+  "played": [],
+  "remaining": 5,
+  "stake": 25,
+  "pot": 300,
   "net": [
-   222,
-   78
+   185,
+   65
   ],
-  "totals": {
-   "noel": 292,
-   "jack": 324,
-   "sam": 323,
-   "weihun": 311,
-   "soonlee": 323,
-   "boonsiang": 248,
-   "tianpin": 341,
-   "chris": 295,
-   "calvinfoo": 284,
-   "shaikzahir": 290,
-   "weichenlim": 310,
-   "wayshoonlim": 284
-  },
-  "order": [
-   "tianpin",
-   "jack",
-   "sam",
-   "soonlee",
-   "weihun",
-   "weichenlim",
-   "chris",
-   "noel",
-   "shaikzahir",
-   "calvinfoo",
-   "wayshoonlim",
-   "boonsiang"
-  ],
-  "gap_to_first": 17,
-  "callout": "Tian Pin leads the December pot on 341, 17 clear of Jack, and would take RM222 if it held \u2014 would, not is. 1 gameweek left; nothing settles until GW18 is final.",
-  "note": "December is 5 of 6 gameweeks in, RM360 in the pot. Nothing settles until the last one is final."
+  "totals": {},
+  "order": [],
+  "gap_to_first": 0,
+  "callout": null,
+  "note": "January opens with GW19 \u2014 RM25 each, RM300 in the pot, 5 gameweeks to decide it."
  },
  "totals": {
   "noel": 980,
@@ -11023,7 +10991,7 @@
     ]
    }
   ],
-  "footer": "GW18 deadline: Wed 30 Dec, 02:00 MYT.",
-  "text": "SuperF \u00b7 GW17 settled \u00b7 Sun 27 Dec\n\nGW17\nWei Chen takes GW17 on 89 pts: RM84 of the RM120 pot, so is owed RM74 after the RM10 stake.\nChris is second on 87: RM36 of the pot, so is owed RM26 after the RM10 stake.\nThe other 10 managers owe RM10 each. Pot RM120 (12 \u00d7 RM10).\n\nEVERY SCORE\n1. Wei Chen \u2014 89 pts (+RM74)\n2. Chris \u2014 87 pts (+RM26)\n3. Calvin \u2014 76 pts (\u2212RM10) [bboost]\n4. Jack \u2014 76 pts (\u2212RM10)\n5. Tian Pin \u2014 73 pts (\u2212RM10) [bboost]\n6. Boon \u2014 62 pts (\u2212RM10) [freehit]\n7. Noel \u2014 59 pts (\u2212RM10)\n8. Sam \u2014 59 pts (\u2212RM10)\n9. Way Shoon \u2014 59 pts (\u2212RM10)\n10. Wei Hun \u2014 58 pts (\u2212RM10)\n11. Soon Lee \u2014 50 pts (\u2212RM10)\n12. Zahir \u2014 45 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 5 of 6 gameweeks in \u2014 RM360 in the pot, 1 gameweek left.\n1. Tian Pin \u2014 341 pts\n2. Jack \u2014 324 pts\n3. Sam \u2014 323 pts\nTian Pin would take RM252 of the RM360 pot (+RM222 after the RM30 stake) if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Jack \u2014 1074 pts\n2. Soon Lee \u2014 1065 pts (9 behind)\n3. Sam \u2014 1065 pts (9 behind)\nJack leads by 9 after 17 gameweeks.\n\nGW18 deadline: Wed 30 Dec, 02:00 MYT.\n"
+  "footer": "GW19 deadline: Sat 2 Jan, 02:30 MYT.",
+  "text": "SuperF \u00b7 GW17 settled \u00b7 Sun 27 Dec\n\nGW17\nWei Chen takes GW17 on 89 pts: RM84 of the RM120 pot, so is owed RM74 after the RM10 stake.\nChris is second on 87: RM36 of the pot, so is owed RM26 after the RM10 stake.\nThe other 10 managers owe RM10 each. Pot RM120 (12 \u00d7 RM10).\n\nEVERY SCORE\n1. Wei Chen \u2014 89 pts (+RM74)\n2. Chris \u2014 87 pts (+RM26)\n3. Calvin \u2014 76 pts (\u2212RM10) [bboost]\n4. Jack \u2014 76 pts (\u2212RM10)\n5. Tian Pin \u2014 73 pts (\u2212RM10) [bboost]\n6. Boon \u2014 62 pts (\u2212RM10) [freehit]\n7. Noel \u2014 59 pts (\u2212RM10)\n8. Sam \u2014 59 pts (\u2212RM10)\n9. Way Shoon \u2014 59 pts (\u2212RM10)\n10. Wei Hun \u2014 58 pts (\u2212RM10)\n11. Soon Lee \u2014 50 pts (\u2212RM10)\n12. Zahir \u2014 45 pts (\u2212RM10)\n\nDECEMBER \u2014 RUNNING\nDecember is 5 of 6 gameweeks in \u2014 RM360 in the pot, 1 gameweek left.\n1. Tian Pin \u2014 341 pts\n2. Jack \u2014 324 pts\n3. Sam \u2014 323 pts\nTian Pin would take RM252 of the RM360 pot (+RM222 after the RM30 stake) if it held \u2014 would, not is. Nothing settles until GW18 is final.\n\nSEASON SO FAR\n1. Jack \u2014 1074 pts\n2. Soon Lee \u2014 1065 pts (9 behind)\n3. Sam \u2014 1065 pts (9 behind)\nJack leads by 9 after 17 gameweeks.\n\nGW19 deadline: Sat 2 Jan, 02:30 MYT.\n"
  }
 }
