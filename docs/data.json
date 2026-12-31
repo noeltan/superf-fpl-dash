@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:58:03Z",
+ "generated_at": "2026-12-31T03:28:33Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -10,7 +10,7 @@
   "season": "2026/27",
   "gameweek": 18,
   "next_gw": 19,
-  "state": "live"
+  "state": "provisional"
  },
  "tz": {
   "name": "Asia/Kuala_Lumpur",
@@ -3043,11 +3043,11 @@
     "ko": "2026-12-30T19:30:00Z",
     "dh": 3,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 3,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 172
    },
    {
@@ -3056,11 +3056,11 @@
     "ko": "2026-12-30T19:30:00Z",
     "dh": 3,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 173
    },
    {
@@ -3069,11 +3069,11 @@
     "ko": "2026-12-30T19:30:00Z",
     "dh": 4,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 1,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 175
    },
    {
@@ -3082,11 +3082,11 @@
     "ko": "2026-12-30T19:30:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 0,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 178
    },
    {
@@ -3095,11 +3095,11 @@
     "ko": "2026-12-30T19:30:00Z",
     "dh": 2,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 2,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 179
    },
    {
@@ -3108,11 +3108,11 @@
     "ko": "2026-12-30T20:15:00Z",
     "dh": 4,
     "da": 3,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 2,
+    "as": 5,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 171
    },
    {
@@ -3121,11 +3121,11 @@
     "ko": "2026-12-30T20:15:00Z",
     "dh": 3,
     "da": 2,
-    "hs": null,
-    "as": null,
-    "started": false,
+    "hs": 0,
+    "as": 4,
+    "started": true,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 177
    }
   ],
@@ -5774,20 +5774,20 @@
   {
    "pos": 1,
    "team": 1,
-   "p": 17,
-   "w": 11,
+   "p": 18,
+   "w": 12,
    "d": 5,
    "l": 1,
-   "gf": 29,
-   "ga": 15,
-   "gd": 14,
-   "pts": 38,
+   "gf": 31,
+   "ga": 16,
+   "gd": 15,
+   "pts": 41,
    "form": [
     "D",
+    "W",
+    "W",
     "D",
-    "W",
-    "W",
-    "D"
+    "W"
    ]
   },
   {
@@ -5830,6 +5830,25 @@
   },
   {
    "pos": 4,
+   "team": 14,
+   "p": 18,
+   "w": 9,
+   "d": 6,
+   "l": 3,
+   "gf": 29,
+   "ga": 19,
+   "gd": 10,
+   "pts": 33,
+   "form": [
+    "L",
+    "D",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "pos": 5,
    "team": 13,
    "p": 18,
    "w": 8,
@@ -5848,102 +5867,102 @@
    ]
   },
   {
-   "pos": 5,
-   "team": 14,
-   "p": 17,
-   "w": 8,
-   "d": 6,
+   "pos": 6,
+   "team": 4,
+   "p": 18,
+   "w": 7,
+   "d": 8,
    "l": 3,
-   "gf": 24,
-   "ga": 17,
-   "gd": 7,
-   "pts": 30,
+   "gf": 32,
+   "ga": 18,
+   "gd": 14,
+   "pts": 29,
    "form": [
+    "D",
     "W",
     "L",
     "D",
-    "W",
-    "D"
-   ]
-  },
-  {
-   "pos": 6,
-   "team": 2,
-   "p": 17,
-   "w": 7,
-   "d": 7,
-   "l": 3,
-   "gf": 31,
-   "ga": 23,
-   "gd": 8,
-   "pts": 28,
-   "form": [
-    "W",
-    "D",
-    "W",
-    "W",
     "W"
    ]
   },
   {
    "pos": 7,
-   "team": 4,
-   "p": 17,
-   "w": 6,
-   "d": 8,
-   "l": 3,
-   "gf": 29,
-   "ga": 17,
-   "gd": 12,
-   "pts": 26,
-   "form": [
-    "D",
-    "D",
-    "W",
-    "L",
-    "D"
-   ]
-  },
-  {
-   "pos": 8,
    "team": 6,
-   "p": 17,
-   "w": 8,
+   "p": 18,
+   "w": 9,
    "d": 2,
    "l": 7,
-   "gf": 33,
+   "gf": 37,
    "ga": 30,
-   "gd": 3,
-   "pts": 26,
+   "gd": 7,
+   "pts": 29,
    "form": [
-    "W",
     "W",
     "D",
     "L",
+    "W",
     "W"
    ]
   },
   {
-   "pos": 9,
-   "team": 17,
-   "p": 17,
+   "pos": 8,
+   "team": 2,
+   "p": 18,
    "w": 7,
-   "d": 4,
-   "l": 6,
-   "gf": 26,
-   "ga": 23,
-   "gd": 3,
-   "pts": 25,
+   "d": 7,
+   "l": 4,
+   "gf": 33,
+   "ga": 28,
+   "gd": 5,
+   "pts": 28,
    "form": [
+    "D",
     "W",
-    "L",
     "W",
     "W",
     "L"
    ]
   },
   {
+   "pos": 9,
+   "team": 17,
+   "p": 18,
+   "w": 7,
+   "d": 5,
+   "l": 6,
+   "gf": 28,
+   "ga": 25,
+   "gd": 3,
+   "pts": 26,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
    "pos": 10,
+   "team": 3,
+   "p": 18,
+   "w": 7,
+   "d": 5,
+   "l": 6,
+   "gf": 24,
+   "ga": 23,
+   "gd": 1,
+   "pts": 26,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "pos": 11,
    "team": 11,
    "p": 18,
    "w": 6,
@@ -5962,7 +5981,7 @@
    ]
   },
   {
-   "pos": 11,
+   "pos": 12,
    "team": 19,
    "p": 18,
    "w": 6,
@@ -5981,26 +6000,26 @@
    ]
   },
   {
-   "pos": 12,
-   "team": 3,
-   "p": 17,
-   "w": 6,
-   "d": 5,
-   "l": 6,
-   "gf": 22,
-   "ga": 23,
-   "gd": -1,
-   "pts": 23,
+   "pos": 13,
+   "team": 18,
+   "p": 18,
+   "w": 4,
+   "d": 7,
+   "l": 7,
+   "gf": 19,
+   "ga": 25,
+   "gd": -6,
+   "pts": 19,
    "form": [
     "D",
-    "L",
-    "L",
     "D",
-    "L"
+    "W",
+    "L",
+    "D"
    ]
   },
   {
-   "pos": 13,
+   "pos": 14,
    "team": 9,
    "p": 18,
    "w": 4,
@@ -6019,95 +6038,76 @@
    ]
   },
   {
-   "pos": 14,
-   "team": 18,
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gf": 17,
-   "ga": 23,
-   "gd": -6,
-   "pts": 18,
-   "form": [
-    "D",
-    "D",
-    "D",
-    "W",
-    "L"
-   ]
-  },
-  {
    "pos": 15,
-   "team": 20,
-   "p": 17,
+   "team": 16,
+   "p": 18,
    "w": 4,
    "d": 5,
-   "l": 8,
-   "gf": 16,
-   "ga": 25,
-   "gd": -9,
+   "l": 9,
+   "gf": 25,
+   "ga": 35,
+   "gd": -10,
    "pts": 17,
    "form": [
+    "W",
+    "L",
     "L",
     "W",
-    "D",
-    "D",
     "W"
    ]
   },
   {
    "pos": 16,
-   "team": 7,
-   "p": 17,
-   "w": 5,
-   "d": 1,
-   "l": 11,
-   "gf": 18,
-   "ga": 37,
-   "gd": -19,
-   "pts": 16,
+   "team": 20,
+   "p": 18,
+   "w": 4,
+   "d": 5,
+   "l": 9,
+   "gf": 16,
+   "ga": 27,
+   "gd": -11,
+   "pts": 17,
    "form": [
     "W",
-    "L",
-    "L",
     "D",
+    "D",
+    "W",
     "L"
    ]
   },
   {
    "pos": 17,
-   "team": 16,
-   "p": 17,
-   "w": 3,
-   "d": 5,
-   "l": 9,
-   "gf": 23,
-   "ga": 35,
-   "gd": -12,
-   "pts": 14,
+   "team": 7,
+   "p": 18,
+   "w": 5,
+   "d": 1,
+   "l": 12,
+   "gf": 19,
+   "ga": 40,
+   "gd": -21,
+   "pts": 16,
    "form": [
     "L",
-    "W",
     "L",
+    "D",
     "L",
-    "W"
+    "L"
    ]
   },
   {
    "pos": 18,
    "team": 10,
-   "p": 17,
+   "p": 18,
    "w": 2,
    "d": 7,
-   "l": 8,
-   "gf": 15,
-   "ga": 27,
-   "gd": -12,
+   "l": 9,
+   "gf": 16,
+   "ga": 29,
+   "gd": -13,
    "pts": 13,
    "form": [
     "D",
-    "D",
+    "L",
     "L",
     "L",
     "L"
@@ -6116,39 +6116,39 @@
   {
    "pos": 19,
    "team": 8,
-   "p": 17,
+   "p": 18,
    "w": 3,
    "d": 4,
-   "l": 10,
+   "l": 11,
    "gf": 23,
-   "ga": 39,
-   "gd": -16,
+   "ga": 41,
+   "gd": -18,
    "pts": 13,
    "form": [
-    "L",
     "D",
     "W",
     "D",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
    "pos": 20,
    "team": 12,
-   "p": 17,
+   "p": 18,
    "w": 3,
    "d": 4,
-   "l": 10,
+   "l": 11,
    "gf": 18,
-   "ga": 35,
-   "gd": -17,
+   "ga": 39,
+   "gd": -21,
    "pts": 13,
    "form": [
     "L",
     "L",
     "L",
-    "L",
-    "D"
+    "D",
+    "L"
    ]
   }
  ],
@@ -8104,7 +8104,213 @@
    "bonus_change": null
   }
  ],
- "provisional": null,
+ "provisional": {
+  "gw": 18,
+  "observed_at": "2026-12-31T03:28:33Z",
+  "leader": "sam",
+  "runner_up": "noel",
+  "margin": 12,
+  "pot": 120,
+  "net": [
+   74,
+   26
+  ],
+  "scores": {
+   "boonsiang": {
+    "points": 52,
+    "hits": 4,
+    "chip": null
+   },
+   "calvinfoo": {
+    "points": 52,
+    "hits": 0,
+    "chip": null
+   },
+   "chris": {
+    "points": 48,
+    "hits": 0,
+    "chip": "3xc"
+   },
+   "jack": {
+    "points": 59,
+    "hits": 0,
+    "chip": "freehit"
+   },
+   "noel": {
+    "points": 98,
+    "hits": 0,
+    "chip": "freehit"
+   },
+   "sam": {
+    "points": 110,
+    "hits": 0,
+    "chip": "freehit"
+   },
+   "shaikzahir": {
+    "points": 83,
+    "hits": 0,
+    "chip": null
+   },
+   "soonlee": {
+    "points": 56,
+    "hits": 0,
+    "chip": null
+   },
+   "tianpin": {
+    "points": 63,
+    "hits": 0,
+    "chip": "freehit"
+   },
+   "wayshoonlim": {
+    "points": 49,
+    "hits": 0,
+    "chip": null
+   },
+   "weichenlim": {
+    "points": 63,
+    "hits": 0,
+    "chip": null
+   },
+   "weihun": {
+    "points": 76,
+    "hits": 0,
+    "chip": null
+   }
+  },
+  "order": [
+   "sam",
+   "noel",
+   "shaikzahir",
+   "weihun",
+   "tianpin",
+   "weichenlim",
+   "jack",
+   "soonlee",
+   "boonsiang",
+   "calvinfoo",
+   "wayshoonlim",
+   "chris"
+  ],
+  "month": {
+   "month": "DEC",
+   "gameweeks": 6,
+   "played": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "remaining": 0,
+   "stake": 30,
+   "pot": 360,
+   "net": [
+    222,
+    78
+   ],
+   "totals": {
+    "boonsiang": 300,
+    "calvinfoo": 336,
+    "chris": 343,
+    "jack": 383,
+    "noel": 390,
+    "sam": 433,
+    "shaikzahir": 373,
+    "soonlee": 379,
+    "tianpin": 404,
+    "wayshoonlim": 333,
+    "weichenlim": 373,
+    "weihun": 387
+   },
+   "order": [
+    "sam",
+    "tianpin",
+    "noel",
+    "weihun",
+    "jack",
+    "soonlee",
+    "shaikzahir",
+    "weichenlim",
+    "chris",
+    "calvinfoo",
+    "wayshoonlim",
+    "boonsiang"
+   ]
+  },
+  "season": {
+   "round": {
+    "boonsiang": 48,
+    "calvinfoo": 52,
+    "chris": 48,
+    "jack": 59,
+    "noel": 98,
+    "sam": 110,
+    "shaikzahir": 83,
+    "soonlee": 56,
+    "tianpin": 63,
+    "wayshoonlim": 49,
+    "weichenlim": 63,
+    "weihun": 76
+   },
+   "totals": {
+    "boonsiang": 936,
+    "calvinfoo": 1003,
+    "chris": 1037,
+    "jack": 1133,
+    "noel": 1078,
+    "sam": 1175,
+    "shaikzahir": 1069,
+    "soonlee": 1121,
+    "tianpin": 1070,
+    "wayshoonlim": 1026,
+    "weichenlim": 1055,
+    "weihun": 1105
+   },
+   "order": [
+    "sam",
+    "jack",
+    "soonlee",
+    "weihun",
+    "noel",
+    "tianpin",
+    "shaikzahir",
+    "weichenlim",
+    "chris",
+    "wayshoonlim",
+    "calvinfoo",
+    "boonsiang"
+   ],
+   "behind": {
+    "boonsiang": 239,
+    "calvinfoo": 172,
+    "chris": 138,
+    "jack": 42,
+    "noel": 97,
+    "sam": 0,
+    "shaikzahir": 106,
+    "soonlee": 54,
+    "tianpin": 105,
+    "wayshoonlim": 149,
+    "weichenlim": 120,
+    "weihun": 70
+   },
+   "rank_prev": {
+    "jack": 1,
+    "soonlee": 2,
+    "sam": 3,
+    "weihun": 4,
+    "tianpin": 5,
+    "weichenlim": 6,
+    "chris": 7,
+    "shaikzahir": 8,
+    "noel": 9,
+    "wayshoonlim": 10,
+    "calvinfoo": 11,
+    "boonsiang": 12
+   }
+  }
+ },
  "months": [
   {
    "month": "AUG",
