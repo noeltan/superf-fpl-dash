@@ -1,12 +1,11 @@
 from,to,amount_rm
-Noel Tan,Sam Lim,176.00
-Calvin Foo,Sam Lim,2.00
-Calvin Foo,Soon Lee Loo,108.00
-Tian Pin Lee,Soon Lee Loo,28.00
-Tian Pin Lee,Wei Hun Wong,82.00
-Wei Chen Lim,Wei Hun Wong,48.00
-Wei Chen Lim,Way Shoon Lim,14.00
-Jack Siah,Way Shoon Lim,44.00
-Jack Siah,Boon Siang Ng,6.00
-Shaik Zahir,Boon Siang Ng,16.00
-Shaik Zahir,Christopher Chin,4.00
+Noel Tan,Sam Lim,180.00
+Calvin Foo,Sam Lim,150.00
+Wei Chen Lim,Sam Lim,102.00
+Jack Siah,Sam Lim,42.00
+Jack Siah,Soon Lee Loo,48.00
+Shaik Zahir,Soon Lee Loo,48.00
+Shaik Zahir,Wei Hun Wong,12.00
+Tian Pin Lee,Wei Hun Wong,42.00
+Christopher Chin,Wei Hun Wong,36.00
+Boon Siang Ng,Way Shoon Lim,18.00
