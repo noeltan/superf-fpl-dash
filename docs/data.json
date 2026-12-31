@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:28:33Z",
+ "generated_at": "2026-12-31T08:42:33Z",
  "league": {
   "id": 310479,
   "name": "SuperF",
@@ -8132,17 +8132,17 @@
     "chip": "3xc"
    },
    "jack": {
-    "points": 59,
+    "points": 57,
     "hits": 0,
     "chip": "freehit"
    },
    "noel": {
-    "points": 98,
+    "points": 94,
     "hits": 0,
     "chip": "freehit"
    },
    "sam": {
-    "points": 110,
+    "points": 106,
     "hits": 0,
     "chip": "freehit"
    },
@@ -8157,7 +8157,7 @@
     "chip": null
    },
    "tianpin": {
-    "points": 63,
+    "points": 61,
     "hits": 0,
     "chip": "freehit"
    },
@@ -8182,8 +8182,8 @@
    "noel",
    "shaikzahir",
    "weihun",
-   "tianpin",
    "weichenlim",
+   "tianpin",
    "jack",
    "soonlee",
    "boonsiang",
@@ -8213,12 +8213,12 @@
     "boonsiang": 300,
     "calvinfoo": 336,
     "chris": 343,
-    "jack": 383,
-    "noel": 390,
-    "sam": 433,
+    "jack": 381,
+    "noel": 386,
+    "sam": 429,
     "shaikzahir": 373,
     "soonlee": 379,
-    "tianpin": 404,
+    "tianpin": 402,
     "wayshoonlim": 333,
     "weichenlim": 373,
     "weihun": 387
@@ -8226,8 +8226,8 @@
    "order": [
     "sam",
     "tianpin",
-    "noel",
     "weihun",
+    "noel",
     "jack",
     "soonlee",
     "shaikzahir",
@@ -8243,12 +8243,12 @@
     "boonsiang": 48,
     "calvinfoo": 52,
     "chris": 48,
-    "jack": 59,
-    "noel": 98,
-    "sam": 110,
+    "jack": 57,
+    "noel": 94,
+    "sam": 106,
     "shaikzahir": 83,
     "soonlee": 56,
-    "tianpin": 63,
+    "tianpin": 61,
     "wayshoonlim": 49,
     "weichenlim": 63,
     "weihun": 76
@@ -8257,12 +8257,12 @@
     "boonsiang": 936,
     "calvinfoo": 1003,
     "chris": 1037,
-    "jack": 1133,
-    "noel": 1078,
-    "sam": 1175,
+    "jack": 1131,
+    "noel": 1074,
+    "sam": 1171,
     "shaikzahir": 1069,
     "soonlee": 1121,
-    "tianpin": 1070,
+    "tianpin": 1068,
     "wayshoonlim": 1026,
     "weichenlim": 1055,
     "weihun": 1105
@@ -8273,8 +8273,8 @@
     "soonlee",
     "weihun",
     "noel",
-    "tianpin",
     "shaikzahir",
+    "tianpin",
     "weichenlim",
     "chris",
     "wayshoonlim",
@@ -8282,18 +8282,18 @@
     "boonsiang"
    ],
    "behind": {
-    "boonsiang": 239,
-    "calvinfoo": 172,
-    "chris": 138,
-    "jack": 42,
+    "boonsiang": 235,
+    "calvinfoo": 168,
+    "chris": 134,
+    "jack": 40,
     "noel": 97,
     "sam": 0,
-    "shaikzahir": 106,
-    "soonlee": 54,
-    "tianpin": 105,
-    "wayshoonlim": 149,
-    "weichenlim": 120,
-    "weihun": 70
+    "shaikzahir": 102,
+    "soonlee": 50,
+    "tianpin": 103,
+    "wayshoonlim": 145,
+    "weichenlim": 116,
+    "weihun": 66
    },
    "rank_prev": {
     "jack": 1,
